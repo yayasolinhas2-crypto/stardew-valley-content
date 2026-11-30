@@ -118,6 +118,8 @@
 
 - 22/11 noite: aprovou a ESTRATÉGIA v2: SÉRIE DIÁRIA dela ('iniciante no ano 3 tentando completar Stardew', episódios Dia 1, Dia 2…) — vai GRAVAR TODO DIA ~10 min. Recusou YouTube Shorts (agora não) e qualquer gasto pago ('não quero gastar').
 
+- 30/11: depois de 2 dias sem post, aprovou tudo e pediu: 'use os conteúdos e vídeos que você já tem e faça vídeos novos' → reaproveitar gravações antigas com ângulos novos é OK pra ela.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|
@@ -181,6 +183,9 @@
 | Ovo Nulo do Krobus → galinha que bota Ovo Nulo, maionese 275 | p065v (aguardando, 29/11 13:00) | — |
 | Pisos da Robin: preço de cada receita | p066c (fotos TikTok, aguardando, 29/11 17:00) | — |
 | Preços absurdos do Carrinho (catálogo 110 mil, retrato Harvey 30 mil) | p067v (aguardando, 30/11 12:00) | — |
+| Galpão 15 mil → Galpão Grande | p068v (aguardando, 02/12 12:00) | — |
+| Caverna da Caveira: antes de entrar (sem elevador, bomba, múmia) | p069v (aguardando, 02/12 17:00) | — |
+| Berçário: 2ª reforma 65 mil + 100 madeira de lei | p070v (aguardando, 02/12 19:30) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

@@ -1,0 +1,66 @@
+{
+ "titulo": "Antes da *CAVERNA DA CAVEIRA*, saiba disso",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1122/3AF2.mp4",
+   "ini": 0.0,
+   "cx": 1000,
+   "cy": 450,
+   "selo": "Caverna da Caveira",
+   "fala": "[séria] Antes de entrar na Caverna da Caveira, saiba disso!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/129B.mp4",
+   "ini": 4.0,
+   "cx": 900,
+   "cy": 450,
+   "selo": "Deserto",
+   "fala": "[explicando] A chave sai no andar cento e vinte da mina, e a caverna fica no deserto."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/1026.mp4",
+   "ini": 0.5,
+   "cx": 960,
+   "cy": 450,
+   "selo": "Sem elevador",
+   "fala": "[chocada] Lá não tem elevador: toda vez você começa do andar um!",
+   "cta": "comenta CAVEIRA"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/3AF2.mp4",
+   "ini": 3.5,
+   "cx": 1000,
+   "cy": 450,
+   "selo": "Escada e bomba",
+   "fala": "[revelando] Escada e bomba te ajudam a descer bem mais rápido."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/3AF2.mp4",
+   "ini": 7.0,
+   "cx": 1000,
+   "cy": 450,
+   "selo": "Múmia",
+   "fala": "[séria] E a múmia só morre de verdade com bomba."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/3AF2.mp4",
+   "ini": 10.0,
+   "cx": 1000,
+   "cy": 450,
+   "selo": "Cuidado",
+   "fala": "[preocupada] Se desmaiar lá, você perde ouro e pode perder itens."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/3AF2.mp4",
+   "ini": 1.0,
+   "cx": 1000,
+   "cy": 450,
+   "selo": "Série no perfil",
+   "fala": "[divertida] Comenta CAVEIRA e me segue: a série completa tá no perfil!",
+   "cta": "comenta CAVEIRA"
+  }
+ ]
+}

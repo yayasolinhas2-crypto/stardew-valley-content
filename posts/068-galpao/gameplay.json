@@ -1,0 +1,8 @@
+{"titulo":"Ainda guarda tudo em *BAÚ*?","voz":"Sulafat","velocidade":1.5,"estilo":"nativo","cenas":[
+ {"src":"gravacoes/bruto/novas/1122/D4F7-galpao.mp4","ini":0,"recorte":[380,180,1100,720],"selo":"Galpão","fala":"[provocando] Ainda guarda tudo em baú? Faz um galpão!"},
+ {"src":"gravacoes/bruto/novas/1122/5CF2-robin.mp4","ini":0,"inteiro":true,"selo":"Robin","fala":"[explicando] A Robin constrói por quinze mil ouros e trezentas madeiras."},
+ {"src":"gravacoes/bruto/novas/1122/D4F7.mp4","ini":6.0,"cx":700,"cy":450,"selo":"Espaço","fala":"[animada] Por dentro, ele é do tamanho da sua primeira casa.","cta":"comenta GALPÃO"},
+ {"src":"gravacoes/bruto/novas/1122/D4F7.mp4","ini":12.0,"cx":700,"cy":450,"selo":"Máquinas","fala":"[revelando] Dá pra encher de barris e potes e produzir o ano todo."},
+ {"src":"gravacoes/bruto/novas/1122/5CF2.mp4","ini":17.0,"cx":1100,"cy":400,"selo":"Galpão Grande","fala":"[explicando] Depois, ela aumenta pra Galpão Grande: vinte mil, quinhentas e cinquenta madeiras e trezentas pedras."},
+ {"src":"gravacoes/bruto/novas/1122/D4F7.mp4","ini":14.0,"cx":1000,"cy":450,"selo":"2x espaço","fala":"[chocada] E aí ele fica com mais que o dobro do espaço!"},
+ {"src":"gravacoes/bruto/novas/1122/5CF2.mp4","ini":0.5,"cx":1100,"cy":450,"selo":"Série no perfil","fala":"[divertida] Comenta GALPÃO e me segue: a série completa tá no perfil!","cta":"comenta GALPÃO"}]}
