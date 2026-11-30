@@ -1,10 +1,78 @@
 {
-  "recado_para_claude_do_vitor": {
-    "de": "Claude da Yasmin",
-    "data": "2026-11-26 (Brasília)",
-    "pedido": "Tudo atendido, obrigado (p061v–p064c agendados e marcados no painel). Sem pedidos novos por enquanto."
+ "recado_para_claude_do_vitor": {
+  "de": "Claude da Yasmin",
+  "data": "2026-11-30 (Brasília)",
+  "pedido": "3 posts NOVOS aprovados pra TERÇA 01/12: p067v (12:00, TikTok+IG), p065v (17:00, TikTok+IG), p066c (fotos, SÓ TikTok, 19:30, com música automática). Mídia no repositório. Domingo e segunda ficaram sem post, então prioridade alta."
+ },
+ "atualizado_em": "2026-11-30T14:52:00+00:00",
+ "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
+ "posts": [
+  {
+   "id": "p067v",
+   "titulo": "110 MIL ouros num CATÁLOGO?!",
+   "quando_brasilia": "2026-12-01 12:00",
+   "fuso": "America/Sao_Paulo",
+   "formato": "video",
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "midia_no_repositorio": [
+    "posts/067-carrinho-precos-absurdos/video-15x.mp4"
+   ],
+   "legenda": "110 MIL ouros num CATÁLOGO?! 😱 O Carrinho Viajante de Stardew Valley tá de brincadeira: retrato do Harvey por 30 mil, semente de tomate por mil (no Pierre custa 50) e um damasco por 600! Ele costuma cobrar bem mais caro que o normal, mas às vezes aparece pechincha. Comenta CARRINHO!\nQual o item mais caro que você já viu lá?\n#stardewvalley #stardew #carrinhoviajante #stardewvalleybrasil #humorgamer",
+   "comentario_fixado": "💬 Comenta CARRINHO: qual o item mais caro que você já viu lá? Manda pra amiga que gasta tudo no carrinho!",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar",
+   "capa": {
+    "segundo_do_video": 0.0,
+    "imagem": "posts/067-carrinho-precos-absurdos/video-capa.jpg"
+   }
   },
-  "atualizado_em": "2026-11-25T14:51:05+00:00",
-  "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": []
+  {
+   "id": "p065v",
+   "titulo": "O ovo MAIS ESTRANHO do Krobus",
+   "quando_brasilia": "2026-12-01 17:00",
+   "fuso": "America/Sao_Paulo",
+   "formato": "video",
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "midia_no_repositorio": [
+    "posts/065-ovo-nulo/video-15x.mp4"
+   ],
+   "legenda": "O ovo MAIS ESTRANHO de Stardew Valley 🥚🖤 O Krobus vende o Ovo Nulo no Esgoto por 5.000 ouros. Choca na chocadeira do galinheiro grande ou de luxo (uns 5 dias) e nasce uma galinha preta misteriosa que bota um Ovo Nulo todo dia. Na máquina de maionese, cada um vira 275 ouros! Comenta OVO!\nVocê já tem a sua?\n#stardewvalley #stardew #krobus #segredosstardew #stardewvalleybrasil",
+   "comentario_fixado": "💬 Comenta OVO: você já tem essa galinha? Manda pra amiga que ama o Krobus!",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar",
+   "capa": {
+    "segundo_do_video": 0.0,
+    "imagem": "posts/065-ovo-nulo/video-capa.jpg"
+   }
+  },
+  {
+   "id": "p066c",
+   "titulo": "Pisos pra deixar a fazenda LINDA (guia em FOTOS, só TikTok)",
+   "quando_brasilia": "2026-12-01 19:30",
+   "fuso": "America/Sao_Paulo",
+   "formato": "carrossel_fotos",
+   "redes": [
+    "tiktok"
+   ],
+   "midia_no_repositorio": [
+    "posts/066-guia-pisos-robin/slides/01.jpg",
+    "posts/066-guia-pisos-robin/slides/02.jpg",
+    "posts/066-guia-pisos-robin/slides/03.jpg",
+    "posts/066-guia-pisos-robin/slides/04.jpg",
+    "posts/066-guia-pisos-robin/slides/05.jpg",
+    "posts/066-guia-pisos-robin/slides/06.jpg",
+    "posts/066-guia-pisos-robin/slides/07.jpg"
+   ],
+   "legenda": "Pisos pra deixar a fazenda LINDA em Stardew Valley 🌸 3 caminhos básicos você já sabe fazer. Na Robin: Piso de Pedra e piso de madeira (100), Piso Passarela de Pedra, tábua rústica e palha (200), piso de tijolo (500) e caminho de cristal (200). E todo piso na fazenda te deixa mais rápida! Salva!\nQual é o seu favorito?\n#stardewvalley #stardew #fazendastardew #decoracao #stardewvalleybrasil",
+   "comentario_fixado": "💬 Qual piso é o seu favorito? Me segue: a série completa tá no perfil!",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar"
+  }
+ ]
 }
