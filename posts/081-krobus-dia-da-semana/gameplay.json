@@ -1,0 +1,64 @@
+{
+ "titulo": "Toda *SEXTA* o Krobus vende isso",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1122/1A50-aspersor.mp4",
+   "ini": 0,
+   "selo": "Sexta",
+   "fala": "[segredo] Toda sexta, o Krobus vende um aspersor de irídio por dez mil!",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 6,
+   "selo": "Salva a lista",
+   "fala": "[explicando] A loja dele muda um item por dia da semana. Salva essa lista!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 10,
+   "selo": "Seg · Ter",
+   "fala": "[explicando] Segunda, gosma por dez. Terça, um geodo especial por trezentos."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 14,
+   "selo": "Qua · Qui",
+   "fala": "[explicando] Quarta, peixe ou ímã por duzentos. Quinta, sementes misturadas por trinta.",
+   "cta": "comenta SEXTA"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-lareira.mp4",
+   "ini": 0,
+   "selo": "Sáb · Dom",
+   "fala": "[animada] Sábado, um prato aleatório. Domingo, asa de morcego por trinta.",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 18,
+   "selo": "Abre todo dia",
+   "fala": "[curiosa] E o Krobus abre todos os dias, até em dia de festival."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT.mp4",
+   "ini": 1,
+   "selo": "Comenta SEXTA",
+   "fala": "[divertida] Comenta SEXTA e manda pra amiga que vive sem aspersor!",
+   "cta": "comenta SEXTA"
+  }
+ ]
+}

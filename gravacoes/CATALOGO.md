@@ -88,9 +88,11 @@ Pasta do Drive: https://drive.google.com/drive/folders/1s03hdm7bwQFwLvH_fmWJ8ivi
 | 89D3 | Festival de Gelo: Lewis "Bem-vinda ao Festival do Gelo!" (4 s), "Pronto para participar da competição de pesca no gelo" (16 s) → p071v |
 | 9847 · 10C9 | Lewis anuncia "yaya com um peixe grande, pegajoso e 5!" (9847 25 s), "Aqui vai seu prêmio!", Ticket de Prêmio, fim do festival → p071v |
 | DAA0 · E5E8 | competição de pesca no gelo (barra de pesca 9–15 s) → p071v |
-| A2A2 · E693 | festival, falas de Sam/Haley/Abigail e Shane/Evelyn/Jodi (não usado) |
+| A2A2 · E693 | festival: Sam 4,2 s, Vincent 11,5, Haley 18,7, Alex 21,2, Abigail 24,4, Maru 27,7 (A2A2); Shane 1,7, George 6,4, Evelyn 12,8 e 15,8, Jodi 25,2 (E693) → p078v, p079v |
 | EDD1 | loja do Festival de Gelo com preços (Árvore da Estrela de Inverno 5000, Espantalho Raro 5000, Tapete Gelado 4000...) → p073v |
 | 7656 · 82FE · F95C | festival das lulas à noite (Sex. 12): Lula 119 cm "Novo recorde!" (7656 29 s), contador 4 → p072v |
 | C0DB · CD5F | festival das lulas de dia (Lula 112 cm) → p072v |
 | 0A76 | festival das lulas Sáb. 13: contador 10, inventário com Boia-armadilha (18 s) → p072v |
 Congelados: 9847-vencedor, 9847-suspense, 89D3-bemvinda, 10C9-premio, 10C9-ticket, 7656-recorde, 0A76-boia.
+
+Lote 1116/1122 Krobus: 43BT (falas 6,3 / 10,6 / 15,6; loja Dom 21: Asa de Morcego 30, Cetro do Retorno 2.000.000, Lareira Monstruosa 20.000), 3TDS (Catálogo do Feiticeiro 150.000, Pó de Borboleta 20.000), 1A50 0,4 s (Sex 26: Aspersor de Irídio) → p080v–p082v.

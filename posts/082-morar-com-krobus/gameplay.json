@@ -1,0 +1,76 @@
+{
+ "titulo": "Dá pra morar com um *MONSTRO*",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-medo.mp4",
+   "ini": 0,
+   "selo": "Sem casar",
+   "fala": "[curiosa] Dá pra morar com um monstro em Stardew Valley, e sem casar!",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-nome.mp4",
+   "ini": 0,
+   "selo": "Krobus",
+   "fala": "[explicando] É o Krobus, do Esgoto. Ele vira seu colega de casa.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 5,
+   "selo": "Só solteira",
+   "fala": "[explicando] Só vale se você for solteira. Ele muda três dias depois de aceitar um pingente."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 12,
+   "selo": "Quarto dele",
+   "fala": "[fofa] Ele ganha um quarto só dele, do lado do seu.",
+   "cta": "comenta KROBUS"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT.mp4",
+   "ini": 0,
+   "selo": "Abraço",
+   "fala": "[divertida] No lugar do beijo, tem abraço. E ele nunca fica com ciúme."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-visitante.mp4",
+   "ini": 0,
+   "selo": "Sem filhos",
+   "fala": "[surpresa] Mas filho não dá: com o Krobus não pode ter nem adotar.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/4XGB.mp4",
+   "ini": 16,
+   "selo": "Dia de chuva",
+   "fala": "[curiosa] E ele só sai de casa em dia de chuva, pra ficar na varanda."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT.mp4",
+   "ini": 2,
+   "selo": "Comenta KROBUS",
+   "fala": "[divertida] Comenta KROBUS e manda pra amiga que moraria com um monstro!",
+   "cta": "comenta KROBUS"
+  }
+ ]
+}

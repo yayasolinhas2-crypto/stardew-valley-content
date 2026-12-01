@@ -1,0 +1,53 @@
+{
+ "titulo": "Faça isso *ANTES* do festival",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/C0DB.mp4",
+   "ini": 2,
+   "selo": "Atenção!",
+   "fala": "[alerta] Cuidado: nesse festival, seus animais podem passar fome!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/CD5F.mp4",
+   "ini": 2,
+   "selo": "Tempo passa",
+   "fala": "[explicando] No festival das lulas o tempo passa, e ninguém alimenta seus bichos por você."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/82FE.mp4",
+   "ini": 3,
+   "selo": "Comida antes",
+   "fala": "[explicando] Então, antes de ir pra praia, garante a comida de todo mundo."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/7656.mp4",
+   "ini": 8,
+   "selo": "Isca selvagem",
+   "fala": "[animada] Leva isca selvagem: ela pode pegar duas lulas de uma vez, e as duas contam!",
+   "cta": "comenta PRAIA"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/0A76.mp4",
+   "ini": 15,
+   "selo": "Máquina de isca",
+   "fala": "[explicando] E leva uma máquina de isca: ela faz isca de lula sem tirar da sua contagem.",
+   "inteiro": true
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/F95C.mp4",
+   "ini": 10,
+   "selo": "Lojas abertas",
+   "fala": "[curiosa] As lojas da praia ficam abertas, e um baú deixado na areia continua lá depois."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/C0DB.mp4",
+   "ini": 20,
+   "selo": "Comenta PRAIA",
+   "fala": "[divertida] Comenta PRAIA e manda pra amiga que vai no festival esse inverno!",
+   "cta": "comenta PRAIA"
+  }
+ ]
+}

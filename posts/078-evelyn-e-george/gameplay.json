@@ -1,0 +1,64 @@
+{
+ "titulo": "Eles se conheceram *AQUI*",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/E693-evelyn1.mp4",
+   "ini": 0,
+   "selo": "História real",
+   "fala": "[emocionada] O George e a Evelyn se conheceram neste festival!",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/E693-evelyn2.mp4",
+   "ini": 0,
+   "selo": "Bola de neve",
+   "fala": "[fofa] Ele acertou ela com uma bola de neve e veio ver se ela estava bem.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/E693.mp4",
+   "ini": 7.5,
+   "selo": "8 de inverno",
+   "fala": "[explicando] Foi no Festival de Gelo, que até hoje acontece todo dia oito de inverno."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/E693-george.mp4",
+   "ini": 0,
+   "selo": "Hoje...",
+   "fala": "[divertida] E hoje? O George reclama que a esposa arrastou ele pro frio.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ],
+   "cta": "comenta AMOR"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/E693.mp4",
+   "ini": 17.5,
+   "selo": "Mas ele foi",
+   "fala": "[fofa] Mas ele foi, né? Isso é amor."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/89D3.mp4",
+   "ini": 8,
+   "selo": "Comenta AMOR",
+   "fala": "[divertida] Comenta AMOR e manda pro seu par que te arrasta pros lugares!",
+   "cta": "comenta AMOR"
+  }
+ ]
+}

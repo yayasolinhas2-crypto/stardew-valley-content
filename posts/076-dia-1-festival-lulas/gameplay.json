@@ -1,0 +1,58 @@
+{
+ "titulo": "O dia *MAIS FÁCIL* do festival",
+ "voz": "Sulafat",
+ "velocidade": 1.25,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/7656.mp4",
+   "ini": 27,
+   "selo": "Dia 1 é mais fácil",
+   "fala": "[segredo] O primeiro dia do festival das lulas é bem mais fácil que o segundo."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/7656-recorde.mp4",
+   "ini": 0,
+   "selo": "1 lula",
+   "fala": "[explicando] No dia doze, uma lula só já te dá vinte iscas de luxo.",
+   "recorte": [
+    0,
+    0,
+    560,
+    440
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/82FE.mp4",
+   "ini": 6,
+   "selo": "3 lulas",
+   "fala": "[animada] Com três, ganha um prato e sementes ou caixas misteriosas."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/F95C.mp4",
+   "ini": 4,
+   "selo": "5 lulas",
+   "fala": "[chocada] Com cinco, uma pérola e três cafés!",
+   "cta": "comenta PÉROLA"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/7656.mp4",
+   "ini": 14,
+   "selo": "8 lulas",
+   "fala": "[explicando] E oito lulas dão o prêmio máximo do dia."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/C0DB.mp4",
+   "ini": 12,
+   "selo": "Dia 2: mais difícil",
+   "fala": "[suspense] No dia treze a conta zera, e precisa de dois, cinco, sete e dez."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/CD5F.mp4",
+   "ini": 14,
+   "selo": "Comenta PÉROLA",
+   "fala": "[divertida] Comenta PÉROLA e manda pra amiga que deixa tudo pro último dia!",
+   "cta": "comenta PÉROLA"
+  }
+ ]
+}

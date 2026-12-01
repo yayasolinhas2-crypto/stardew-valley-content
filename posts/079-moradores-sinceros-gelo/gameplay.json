@@ -1,0 +1,88 @@
+{
+ "titulo": "Os moradores *SINCEROS* no gelo",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/E693-shane.mp4",
+   "ini": 0,
+   "selo": "Shane",
+   "fala": "[divertida] O Shane queria um festival de pizza no lugar desse.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2-alex.mp4",
+   "ini": 0,
+   "selo": "Alex",
+   "fala": "[divertida] O Alex até topa boneco de neve, mas tá ansioso é pela primavera.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2-maru.mp4",
+   "ini": 0,
+   "selo": "Maru",
+   "fala": "[fofa] A Maru admite: não é criativa com bonecos de neve.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2-abigail.mp4",
+   "ini": 0,
+   "selo": "Abigail",
+   "fala": "[animada] Já a Abigail fez um capanga de neve!",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ],
+   "cta": "comenta NEVE"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2-haley.mp4",
+   "ini": 0,
+   "selo": "Haley",
+   "fala": "[surpresa] E a Haley? Acha que brincar na neve pode ser divertido!",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2-vincent.mp4",
+   "ini": 0,
+   "selo": "Vincent",
+   "fala": "[fofa] E o Vincent jura que viu um peixe lá embaixo.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/A2A2.mp4",
+   "ini": 26,
+   "selo": "Comenta NEVE",
+   "fala": "[divertida] Comenta NEVE: qual morador é você no inverno?",
+   "cta": "comenta NEVE"
+  }
+ ]
+}

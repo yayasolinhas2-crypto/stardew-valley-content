@@ -120,6 +120,8 @@
 
 - 30/11: depois de 2 dias sem post, aprovou tudo e pediu: 'use os conteúdos e vídeos que você já tem e faça vídeos novos' → reaproveitar gravações antigas com ângulos novos é OK pra ela.
 
+- 01/12: 'extraia TUDO, exatamente TUDO que puder dos vídeos… faça os vídeos usando o mesmo vídeo até quando der, mas mudando a estratégia ou a fala' → REGRA: cada gravação deve render vários vídeos com ângulos diferentes (erros, história, lista, curiosidade, POV), antes de pedir gravação nova.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|
@@ -189,6 +191,15 @@
 | Festival de Gelo: pesca no gelo (5 peixes, prêmios) | p071v (aguardando, 03/12 17:00) | — |
 | Festival das lulas: lula 119 cm, 10 lulas, prêmios | p072v (aguardando, 03/12 19:30) | — |
 | Loja do Festival de Gelo (preços) | p073v (aguardando, 03/12 12:00) | — |
+| 3 erros na pesca no gelo (rio não conta, último peixe, sem isca, sem XP) | p074v (aguardando, 04/12 17:00) | — |
+| Antes do festival das lulas (animais com fome, isca selvagem, máquina de isca) | p075v (aguardando, 05/12 17:00) | — |
+| Dia 1 do festival das lulas é mais fácil (prêmios 1/3/5/8) | p076v (aguardando, 06/12 20:30) | — |
+| Lula só à noite (18h–2h, 30–124 cm, tinta, lula frita, pedido do Willy) | p077v (aguardando, 06/12 13:00) | — |
+| George e Evelyn se conheceram no Festival de Gelo (história) | p078v (aguardando, 04/12 19:30) | — |
+| Moradores sinceros no Festival de Gelo (Shane pizza etc.) | p079v (aguardando, 05/12 20:30) | — |
+| Krobus: item de 2 milhões (Cetro do Retorno, catálogo 150 mil, pó do pet) | p080v (aguardando, 04/12 12:00) | — |
+| Krobus: item de cada dia da semana (sexta = aspersor de irídio) | p081v (aguardando, 05/12 13:00) | — |
+| Morar com o Krobus (colega de casa, sem filhos) | p082v (aguardando, 06/12 17:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

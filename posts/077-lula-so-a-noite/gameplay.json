@@ -1,0 +1,65 @@
+{
+ "titulo": "A lula *SÓ* aparece à noite",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/7656.mp4",
+   "ini": 25,
+   "selo": "Só à noite",
+   "fala": "[curiosa] Sabia que a lula só aparece à noite? Fora do festival, claro."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/F95C.mp4",
+   "ini": 2,
+   "selo": "18h às 2h",
+   "fala": "[explicando] É no inverno, no mar, das seis da tarde às duas da manhã."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/82FE.mp4",
+   "ini": 5,
+   "selo": "Qualquer clima",
+   "fala": "[explicando] Chuva ou sol, tanto faz."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/7656-recorde.mp4",
+   "ini": 0,
+   "selo": "30 a 124 cm",
+   "fala": "[animada] E vai de trinta a cento e vinte e quatro centímetros.",
+   "recorte": [
+    380,
+    250,
+    560,
+    240
+   ],
+   "cta": "comenta TINTA"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/0A76.mp4",
+   "ini": 20,
+   "selo": "Tinta de lula",
+   "fala": "[surpresa] No tanque de peixes, ela não dá ova: dá tinta de lula!",
+   "inteiro": true
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/C0DB.mp4",
+   "ini": 22,
+   "selo": "Lula frita",
+   "fala": "[explicando] Ela vira lula frita, e a receita chega por carta da Jodi."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/CD5F.mp4",
+   "ini": 20,
+   "selo": "Pedido do Willy",
+   "fala": "[curiosa] E o Willy pede uma lula no dia dois de inverno, e paga oitocentos."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/F95C.mp4",
+   "ini": 20,
+   "selo": "Comenta TINTA",
+   "fala": "[divertida] Comenta TINTA e manda pra amiga que só pesca de dia!",
+   "cta": "comenta TINTA"
+  }
+ ]
+}

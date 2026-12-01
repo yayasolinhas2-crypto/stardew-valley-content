@@ -1,0 +1,83 @@
+{
+ "titulo": "Esse item custa *2 MILHÕES*",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-cetro.mp4",
+   "ini": 0,
+   "selo": "2.000.000",
+   "fala": "[chocada] Esse item custa dois milhões de ouros!",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-cetro.mp4",
+   "ini": 0,
+   "selo": "Cetro do Retorno",
+   "fala": "[explicando] É o Cetro do Retorno: aponta pro céu e volta pra casa quando quiser.",
+   "inteiro": true
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/3TDS-catalogo.mp4",
+   "ini": 0,
+   "selo": "150.000",
+   "fala": "[curiosa] Do lado, o Catálogo do Feiticeiro, por cento e cinquenta mil.",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-lareira.mp4",
+   "ini": 0,
+   "selo": "20.000",
+   "fala": "[explicando] E uma lareira monstruosa por vinte mil.",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ],
+   "cta": "comenta CETRO"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT-visitante.mp4",
+   "ini": 0,
+   "selo": "Krobus",
+   "fala": "[explicando] Quem vende é o Krobus, no Esgoto. A loja abre todo dia, até em festival.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/3TDS-po.mp4",
+   "ini": 0,
+   "selo": "Irreversível",
+   "fala": "[chocada] E tem um pó de vinte mil que tira seu pet da fazenda. Pra sempre.",
+   "recorte": [
+    180,
+    180,
+    1520,
+    900
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/43BT.mp4",
+   "ini": 0,
+   "selo": "Comenta CETRO",
+   "fala": "[divertida] Comenta CETRO e manda pra amiga que juntaria os dois milhões!",
+   "cta": "comenta CETRO"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "titulo": "3 erros que fazem você *PERDER*",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1130/E5E8.mp4",
+   "ini": 24,
+   "selo": "3 erros",
+   "fala": "[provocando] Três erros que fazem você perder a pesca no gelo pro Willy."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/DAA0.mp4",
+   "ini": 2,
+   "selo": "Erro 1",
+   "fala": "[explicando] Erro um: pescar no rio. Rio não conta, só o lago e a lagoa."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/DAA0.mp4",
+   "ini": 9,
+   "selo": "Erro 2",
+   "fala": "[suspense] Erro dois: puxar o último peixe no fim do tempo."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/DAA0.mp4",
+   "ini": 12,
+   "selo": "Não conta!",
+   "fala": "[explicando] Se a animação do peixe não terminar, ele não conta.",
+   "cta": "comenta WILLY"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/E5E8.mp4",
+   "ini": 5,
+   "selo": "Erro 3",
+   "fala": "[explicando] Erro três: confiar na sua vara boa. Lá não dá pra usar isca nem equipamento."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/9847-suspense.mp4",
+   "ini": 0,
+   "selo": "Sem experiência",
+   "fala": "[curiosa] E nem sobe de nível: peixe do festival não dá experiência.",
+   "recorte": [
+    300,
+    590,
+    1320,
+    460
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/DAA0.mp4",
+   "ini": 24,
+   "selo": "Comenta WILLY",
+   "fala": "[divertida] Comenta WILLY e manda pra amiga que perdeu por um peixe!",
+   "cta": "comenta WILLY"
+  }
+ ]
+}
