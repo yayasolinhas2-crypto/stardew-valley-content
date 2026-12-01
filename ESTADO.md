@@ -1,6 +1,6 @@
 # Estado atual (passagem de bastão entre chats) — atualizar no fim de cada dia
 
-Atualizado: 16/11/2026 (11:50 Brasília, bom dia).
+Atualizado: 01/12/2026 (manhã Brasília).
 
 ## Quem / o quê
 - Perfil @segredosdovalley (TikTok + Instagram), Stardew Valley em PT-BR. Meta: **10.000 seguidores até 09/12/2026**.
@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- 01/12: Vitor agendou 065–070 (01 e 02/12), painel marcado 'agendado'. Ela subiu o lote 1130 (Festival de Gelo + festival das lulas) e disse que o Vitor mexe direto no Metricool. Produzi p073v loja do Festival de Gelo (qui 03/12 12:00), p071v pesca no gelo (17:00), p072v lula 119 cm (19:30) AGUARDANDO. Narração conferida (diferencas []). Série diária ainda sem 'Dia 1'. Não rodar gameplay.py em paralelo (pasta TMP compartilhada).
 - 30/11: ela APROVOU 065–067 → pedidos ao Vitor pra ter 01/12. Pediu 'use os conteúdos e vídeos que você já tem e faça vídeos novos' → p068v galpão (qua 02/12 12:00), p069v Caverna da Caveira dicas (qua 17:00), p070v berçário/2ª reforma 65 mil + 100 madeira de lei (qua 19:30) AGUARDANDO.
 - Bom dia 30/11 (seg): 2º dia SEM post (065–067 não aprovados). Remarquei os 3 pra ter 01/12 (12:00 p067v, 17:00 p065v, 19:30 p066c). Sem gravação e sem prints há 8 dias. Skills GitHub (seg): nada útil pro nicho.
 - Pauta 29/11: nada novo (sem gravação; 065–067 ainda não aprovados). Não produzi.

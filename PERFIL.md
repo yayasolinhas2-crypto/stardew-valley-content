@@ -185,7 +185,10 @@
 | Preços absurdos do Carrinho (catálogo 110 mil, retrato Harvey 30 mil) | p067v (aguardando, 30/11 12:00) | — |
 | Galpão 15 mil → Galpão Grande | p068v (aguardando, 02/12 12:00) | — |
 | Caverna da Caveira: antes de entrar (sem elevador, bomba, múmia) | p069v (aguardando, 02/12 17:00) | — |
-| Berçário: 2ª reforma 65 mil + 100 madeira de lei | p070v (aguardando, 02/12 19:30) | — |
+| Berçário: 2ª reforma 65 mil + 100 madeira de lei | p070v (agendado, 02/12 19:30) | — |
+| Festival de Gelo: pesca no gelo (5 peixes, prêmios) | p071v (aguardando, 03/12 17:00) | — |
+| Festival das lulas: lula 119 cm, 10 lulas, prêmios | p072v (aguardando, 03/12 19:30) | — |
+| Loja do Festival de Gelo (preços) | p073v (aguardando, 03/12 12:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

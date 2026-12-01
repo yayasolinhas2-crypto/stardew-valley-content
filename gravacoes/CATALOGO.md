@@ -81,3 +81,16 @@ Pasta do Drive: https://drive.google.com/drive/folders/1s03hdm7bwQFwLvH_fmWJ8ivi
 | 6541 · A4D9 · F4C0 | fazenda + inventário/baú |
 | D4F7 | Robin: Galpão/Lago de peixes, construção na fazenda |
 | ED38 | loja noturna (Cabeça de Abóbora…) + diálogo |
+
+## Lote 1130 (subido 30/11, baixado em gravacoes/bruto/novas/1130/)
+| Código | O que tem |
+|---|---|
+| 89D3 | Festival de Gelo: Lewis "Bem-vinda ao Festival do Gelo!" (4 s), "Pronto para participar da competição de pesca no gelo" (16 s) → p071v |
+| 9847 · 10C9 | Lewis anuncia "yaya com um peixe grande, pegajoso e 5!" (9847 25 s), "Aqui vai seu prêmio!", Ticket de Prêmio, fim do festival → p071v |
+| DAA0 · E5E8 | competição de pesca no gelo (barra de pesca 9–15 s) → p071v |
+| A2A2 · E693 | festival, falas de Sam/Haley/Abigail e Shane/Evelyn/Jodi (não usado) |
+| EDD1 | loja do Festival de Gelo com preços (Árvore da Estrela de Inverno 5000, Espantalho Raro 5000, Tapete Gelado 4000...) → p073v |
+| 7656 · 82FE · F95C | festival das lulas à noite (Sex. 12): Lula 119 cm "Novo recorde!" (7656 29 s), contador 4 → p072v |
+| C0DB · CD5F | festival das lulas de dia (Lula 112 cm) → p072v |
+| 0A76 | festival das lulas Sáb. 13: contador 10, inventário com Boia-armadilha (18 s) → p072v |
+Congelados: 9847-vencedor, 9847-suspense, 89D3-bemvinda, 10C9-premio, 10C9-ticket, 7656-recorde, 0A76-boia.

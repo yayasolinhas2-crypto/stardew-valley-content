@@ -1,0 +1,9 @@
+{"titulo":"O segredo da *PESCA NO GELO*","voz":"Sulafat","velocidade":1.5,"estilo":"nativo","cenas":[
+ {"src":"gravacoes/bruto/novas/1130/9847-vencedor.mp4","ini":0,"recorte":[300,590,1320,460],"selo":"Eu venci!","fala":"[animada] Ganhei a pesca no gelo! E o segredo é só cinco peixes."},
+ {"src":"gravacoes/bruto/novas/1130/89D3-bemvinda.mp4","ini":0,"inteiro":true,"selo":"8 de inverno","fala":"[explicando] É o Festival de Gelo, todo dia oito de inverno, na floresta."},
+ {"src":"gravacoes/bruto/novas/1130/DAA0.mp4","ini":8,"selo":"Competição","fala":"[animada] Você disputa com o Willy, a Pam e o Elliott."},
+ {"src":"gravacoes/bruto/novas/1130/E5E8.mp4","ini":20,"selo":"Dica","fala":"[explicando] Dica: fica coladinha no buraco e jogue a linha bem curtinho.","cta":"comenta GELO"},
+ {"src":"gravacoes/bruto/novas/1130/9847-suspense.mp4","ini":0,"recorte":[300,590,1320,460],"selo":"Mínimo: 5 peixes","fala":"[suspense] Pegou menos de cinco? Quem ganha é o Willy."},
+ {"src":"gravacoes/bruto/novas/1130/10C9-premio.mp4","ini":0,"inteiro":true,"selo":"1ª vitória","fala":"[animada] A primeira vitória dá chapéu de marinheiro, ímã e equipamentos de pesca."},
+ {"src":"gravacoes/bruto/novas/1130/10C9-ticket.mp4","ini":0,"inteiro":true,"selo":"Ticket de Prêmio","fala":"[explicando] Nas próximas, um Ticket de Prêmio, igual eu ganhei."},
+ {"src":"gravacoes/bruto/novas/1130/DAA0.mp4","ini":22,"selo":"Comenta GELO","fala":"[divertida] Comenta GELO e manda pra amiga que sempre perde pro Willy!","cta":"comenta GELO"}]}
