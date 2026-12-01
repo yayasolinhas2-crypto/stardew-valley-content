@@ -1,16 +1,16 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-11-30 (Brasília)",
-    "pedido": "6 posts NOVOS aprovados (prioridade alta, domingo e segunda ficaram sem post). TERÇA 01/12: p067v (12:00, TikTok+IG), p065v (17:00, TikTok+IG), p066c (fotos, SÓ TikTok, 19:30, com música automática). QUARTA 02/12: p068v (12:00, TikTok+IG), p069v (17:00, TikTok+IG), p070v (19:30, TikTok+IG). Mídia no repositório."
+    "data": "2026-12-01 (Brasília)",
+    "pedido": "Obrigado: p065v–p070v marcados como agendados no painel. 3 posts NOVOS aprovados pra QUINTA 03/12: p073v (12:00), p071v (17:00) e p072v (19:30), todos TikTok+Instagram. Mídia no repositório."
   },
-  "atualizado_em": "2026-11-30T20:09:01+00:00",
+  "atualizado_em": "2026-12-01T11:10:05+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
   "posts": [
     {
-      "id": "p067v",
-      "titulo": "110 MIL ouros num CATÁLOGO?!",
-      "quando_brasilia": "2026-12-01 12:00",
+      "id": "p073v",
+      "titulo": "A loja ESCONDIDA do inverno",
+      "quando_brasilia": "2026-12-03 12:00",
       "fuso": "America/Sao_Paulo",
       "formato": "video",
       "redes": [
@@ -18,21 +18,21 @@
         "instagram"
       ],
       "midia_no_repositorio": [
-        "posts/067-carrinho-precos-absurdos/video-15x.mp4"
+        "posts/073-loja-festival-gelo/video-15x.mp4"
       ],
-      "legenda": "110 MIL ouros num CATÁLOGO?! 😱 O Carrinho Viajante de Stardew Valley tá de brincadeira: retrato do Harvey por 30 mil, semente de tomate por mil (no Pierre custa 50) e um damasco por 600! Ele costuma cobrar bem mais caro que o normal, mas às vezes aparece pechincha. Comenta CARRINHO!\nQual o item mais caro que você já viu lá?\n#stardewvalley #stardew #carrinhoviajante #stardewvalleybrasil #humorgamer",
-      "comentario_fixado": "💬 Comenta CARRINHO: qual o item mais caro que você já viu lá? Manda pra amiga que gasta tudo no carrinho!",
+      "legenda": "5 mil ouros numa árvore?! 🎄 É a loja do Festival de Gelo de Stardew Valley, que só aparece no dia 8 de inverno. Tem espantalho raro (5.000), tapete gelado (4.000), arandela e mesa de apoio de inverno (1.000 cada), bandeira de gelo (800), papel de parede (500) e comida de festa por 200. Comenta LOJA e manda pra amiga que ama decorar a casa!\nO que você compraria primeiro?\n#stardewvalley #stardew #festivaldegelo #dicasstardewvalley #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta LOJA: o que você compraria primeiro?",
       "conteudo_gerado_por_ia": false,
       "status": "pronto_para_agendar",
       "capa": {
         "segundo_do_video": 0.0,
-        "imagem": "posts/067-carrinho-precos-absurdos/video-capa.jpg"
+        "imagem": "posts/073-loja-festival-gelo/video-capa.jpg"
       }
     },
     {
-      "id": "p065v",
-      "titulo": "O ovo MAIS ESTRANHO do Krobus",
-      "quando_brasilia": "2026-12-01 17:00",
+      "id": "p071v",
+      "titulo": "O segredo da PESCA NO GELO",
+      "quando_brasilia": "2026-12-03 17:00",
       "fuso": "America/Sao_Paulo",
       "formato": "video",
       "redes": [
@@ -40,44 +40,21 @@
         "instagram"
       ],
       "midia_no_repositorio": [
-        "posts/065-ovo-nulo/video-15x.mp4"
+        "posts/071-pesca-no-gelo/video-15x.mp4"
       ],
-      "legenda": "O ovo MAIS ESTRANHO de Stardew Valley 🥚🖤 O Krobus vende o Ovo Nulo no Esgoto por 5.000 ouros. Choca na chocadeira do galinheiro grande ou de luxo (uns 5 dias) e nasce uma galinha preta misteriosa que bota um Ovo Nulo todo dia. Na máquina de maionese, cada um vira 275 ouros! Comenta OVO!\nVocê já tem a sua?\n#stardewvalley #stardew #krobus #segredosstardew #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta OVO: você já tem essa galinha? Manda pra amiga que ama o Krobus!",
+      "legenda": "Ganhei a pesca no gelo do Festival de Gelo! 🎣❄️ O segredo: pegar pelo menos 5 peixes, senão o Willy ganha. Fica coladinha no buraco e joga a linha bem curtinho. A primeira vitória dá chapéu de marinheiro, ímã e equipamentos de pesca; as próximas dão um Ticket de Prêmio. Comenta GELO e manda pra amiga que sempre perde pro Willy!\nVocê já ganhou do Willy?\n#stardewvalley #stardew #festivaldegelo #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta GELO: você já ganhou do Willy?",
       "conteudo_gerado_por_ia": false,
       "status": "pronto_para_agendar",
       "capa": {
         "segundo_do_video": 0.0,
-        "imagem": "posts/065-ovo-nulo/video-capa.jpg"
+        "imagem": "posts/071-pesca-no-gelo/video-capa.jpg"
       }
     },
     {
-      "id": "p066c",
-      "titulo": "Pisos pra deixar a fazenda LINDA (guia em FOTOS, só TikTok)",
-      "quando_brasilia": "2026-12-01 19:30",
-      "fuso": "America/Sao_Paulo",
-      "formato": "carrossel_fotos",
-      "redes": [
-        "tiktok"
-      ],
-      "midia_no_repositorio": [
-        "posts/066-guia-pisos-robin/slides/01.jpg",
-        "posts/066-guia-pisos-robin/slides/02.jpg",
-        "posts/066-guia-pisos-robin/slides/03.jpg",
-        "posts/066-guia-pisos-robin/slides/04.jpg",
-        "posts/066-guia-pisos-robin/slides/05.jpg",
-        "posts/066-guia-pisos-robin/slides/06.jpg",
-        "posts/066-guia-pisos-robin/slides/07.jpg"
-      ],
-      "legenda": "Pisos pra deixar a fazenda LINDA em Stardew Valley 🌸 3 caminhos básicos você já sabe fazer. Na Robin: Piso de Pedra e piso de madeira (100), Piso Passarela de Pedra, tábua rústica e palha (200), piso de tijolo (500) e caminho de cristal (200). E todo piso na fazenda te deixa mais rápida! Salva!\nQual é o seu favorito?\n#stardewvalley #stardew #fazendastardew #decoracao #stardewvalleybrasil",
-      "comentario_fixado": "💬 Qual piso é o seu favorito? Me segue: a série completa tá no perfil!",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar"
-    },
-    {
-      "id": "p068v",
-      "titulo": "Ainda guarda tudo em BAÚ?",
-      "quando_brasilia": "2026-12-02 12:00",
+      "id": "p072v",
+      "titulo": "Peguei uma lula GIGANTE",
+      "quando_brasilia": "2026-12-03 19:30",
       "fuso": "America/Sao_Paulo",
       "formato": "video",
       "redes": [
@@ -85,59 +62,15 @@
         "instagram"
       ],
       "midia_no_repositorio": [
-        "posts/068-galpao/video-15x.mp4"
+        "posts/072-festival-da-lula/video-15x.mp4"
       ],
-      "legenda": "Ainda guarda tudo em BAÚ em Stardew Valley? Faz um GALPÃO! 🏠 A Robin constrói por 15 mil ouros + 300 madeiras, e por dentro ele é do tamanho da sua primeira casa: dá pra encher de barris e potes. Depois vira Galpão Grande (20 mil, 550 madeiras e 300 pedras) com mais que o dobro do espaço! Comenta GALPÃO!\nVocê já tem o seu?\n#stardewvalley #stardew #dicasstardewvalley #galpao #stardewiniciante",
-      "comentario_fixado": "💬 Comenta GALPÃO: o que você guarda no seu? Manda pra amiga que tem 50 baús!",
+      "legenda": "Peguei uma lula de 119 cm em Stardew Valley! 🦑 Novo recorde. É o festival das lulas, dias 12 e 13 de inverno, na praia: nesses dois dias a lula aparece o dia todo. Quanto mais lula, melhor o prêmio, e a conta zera no outro dia. Com 10 lulas no 2º dia, o prêmio é um chapéu de lula! Comenta LULA e manda pra amiga que pesca contigo no inverno!\nQuantas lulas você já pegou?\n#stardewvalley #stardew #squidfest #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta LULA: quantas você pegou no festival?",
       "conteudo_gerado_por_ia": false,
       "status": "pronto_para_agendar",
       "capa": {
         "segundo_do_video": 0.0,
-        "imagem": "posts/068-galpao/video-capa.jpg"
-      }
-    },
-    {
-      "id": "p069v",
-      "titulo": "Antes da CAVERNA DA CAVEIRA, saiba disso",
-      "quando_brasilia": "2026-12-02 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/069-caverna-da-caveira/video-15x.mp4"
-      ],
-      "legenda": "Antes de entrar na CAVERNA DA CAVEIRA de Stardew Valley, saiba disso 💀 A chave sai no andar 120 da mina e a caverna fica no deserto. Lá NÃO tem elevador: toda vez começa do andar 1! Escada e bomba ajudam a descer rápido, múmia só morre de verdade com bomba e, se desmaiar, você perde ouro e itens. Comenta CAVEIRA!\nAté que andar você já chegou?\n#stardewvalley #stardew #cavernadacaveira #dicasstardewvalley #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta CAVEIRA: até que andar você já chegou? Manda pra amiga que vive desmaiando lá!",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/069-caverna-da-caveira/video-capa.jpg"
-      }
-    },
-    {
-      "id": "p070v",
-      "titulo": "Quer ter FILHO em Stardew?",
-      "quando_brasilia": "2026-12-02 19:30",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/070-bercario-robin/video-15x.mp4"
-      ],
-      "legenda": "Quer ter FILHO em Stardew Valley? 👶 Primeiro sua casa precisa de um berçário: é a segunda reforma da Robin, por 65 mil ouros e 100 madeiras de lei (e precisa ter feito a primeira reforma antes). Madeira de lei: o Bosque Secreto dá 12 por dia! Comenta CASA e manda pra amiga que quer ter filho no jogo!\nQuantos filhos você quer?\n#stardewvalley #stardew #casamentostardew #dicasstardewvalley #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta CASA: quantos filhos você quer no jogo?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/070-bercario-robin/video-capa.jpg"
+        "imagem": "posts/072-festival-da-lula/video-capa.jpg"
       }
     }
   ]
