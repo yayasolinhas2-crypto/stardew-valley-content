@@ -1,77 +1,10 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-12-01 (Brasília)",
-    "pedido": "Obrigado: p065v–p070v marcados como agendados no painel. 3 posts NOVOS aprovados pra QUINTA 03/12: p073v (12:00), p071v (17:00) e p072v (19:30), todos TikTok+Instagram. Mídia no repositório."
+    "data": "2026-12-02",
+    "pedido": "Obrigado: p071v–p073v marcados como agendados no painel. Fila vazia por enquanto; p074v–p082v (sex 04 a dom 06/12) aguardam aprovação da Yasmin."
   },
   "atualizado_em": "2026-12-01T11:10:05+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": [
-    {
-      "id": "p073v",
-      "titulo": "A loja ESCONDIDA do inverno",
-      "quando_brasilia": "2026-12-03 12:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/073-loja-festival-gelo/video-15x.mp4"
-      ],
-      "legenda": "5 mil ouros numa árvore?! 🎄 É a loja do Festival de Gelo de Stardew Valley, que só aparece no dia 8 de inverno. Tem espantalho raro (5.000), tapete gelado (4.000), arandela e mesa de apoio de inverno (1.000 cada), bandeira de gelo (800), papel de parede (500) e comida de festa por 200. Comenta LOJA e manda pra amiga que ama decorar a casa!\nO que você compraria primeiro?\n#stardewvalley #stardew #festivaldegelo #dicasstardewvalley #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta LOJA: o que você compraria primeiro?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/073-loja-festival-gelo/video-capa.jpg"
-      }
-    },
-    {
-      "id": "p071v",
-      "titulo": "O segredo da PESCA NO GELO",
-      "quando_brasilia": "2026-12-03 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/071-pesca-no-gelo/video-15x.mp4"
-      ],
-      "legenda": "Ganhei a pesca no gelo do Festival de Gelo! 🎣❄️ O segredo: pegar pelo menos 5 peixes, senão o Willy ganha. Fica coladinha no buraco e joga a linha bem curtinho. A primeira vitória dá chapéu de marinheiro, ímã e equipamentos de pesca; as próximas dão um Ticket de Prêmio. Comenta GELO e manda pra amiga que sempre perde pro Willy!\nVocê já ganhou do Willy?\n#stardewvalley #stardew #festivaldegelo #pescastardew #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta GELO: você já ganhou do Willy?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/071-pesca-no-gelo/video-capa.jpg"
-      }
-    },
-    {
-      "id": "p072v",
-      "titulo": "Peguei uma lula GIGANTE",
-      "quando_brasilia": "2026-12-03 19:30",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/072-festival-da-lula/video-15x.mp4"
-      ],
-      "legenda": "Peguei uma lula de 119 cm em Stardew Valley! 🦑 Novo recorde. É o festival das lulas, dias 12 e 13 de inverno, na praia: nesses dois dias a lula aparece o dia todo. Quanto mais lula, melhor o prêmio, e a conta zera no outro dia. Com 10 lulas no 2º dia, o prêmio é um chapéu de lula! Comenta LULA e manda pra amiga que pesca contigo no inverno!\nQuantas lulas você já pegou?\n#stardewvalley #stardew #squidfest #pescastardew #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta LULA: quantas você pegou no festival?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/072-festival-da-lula/video-capa.jpg"
-      }
-    }
-  ]
+  "posts": []
 }
