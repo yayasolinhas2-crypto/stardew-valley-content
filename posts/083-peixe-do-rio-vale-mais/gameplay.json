@@ -1,0 +1,76 @@
+{
+ "titulo": "O peixe do rio que vale *4x MAIS*",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1115/8P7N.mp4",
+   "ini": 0.3,
+   "recorte": [
+    700,
+    330,
+    520,
+    320
+   ],
+   "selo": "150 ouros",
+   "fala": "[chocada] Esse peixe do rio vale quase quatro vezes uma sardinha!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/8P7N.mp4",
+   "ini": 2,
+   "selo": "Outono e inverno",
+   "fala": "[explicando] É o Salmão Híbrido: no rio, no outono e no inverno, das seis às sete da noite."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/4KMH-sardinha.mp4",
+   "ini": 0,
+   "selo": "40 ouros",
+   "fala": "[explicando] A sardinha, que vem do mar, vale só quarenta.",
+   "recorte": [
+    650,
+    170,
+    620,
+    330
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/6VZ5-achiga.mp4",
+   "ini": 0,
+   "selo": "50 ouros",
+   "fala": "[curiosa] O achigã-pequeno, do rio, vale cinquenta e aparece a qualquer hora.",
+   "cta": "comenta RIO",
+   "recorte": [
+    650,
+    170,
+    620,
+    330
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/7FGE-lixo.mp4",
+   "ini": 0,
+   "selo": "Reciclar",
+   "fala": "[divertida] E o lixo? Na máquina de reciclar vira pedra, carvão ou minério de ferro.",
+   "recorte": [
+    650,
+    170,
+    620,
+    330
+   ]
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/6GQP.mp4",
+   "ini": 21,
+   "selo": "Pacote do rio",
+   "fala": "[animada] Dica: guarda um Salmão Híbrido, ele vai no pacote de peixes de rio."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/529N.mp4",
+   "ini": 18,
+   "selo": "Comenta RIO",
+   "fala": "[divertida] Comenta RIO e manda pra amiga que só pesca no mar!",
+   "cta": "comenta RIO"
+  }
+ ]
+}

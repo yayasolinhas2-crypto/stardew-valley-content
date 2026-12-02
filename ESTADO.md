@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Pauta 02/12: sem gravação nova (sem episódio). Fiz p083v (pescas de outono do lote 1115: Salmão Híbrido × Sardinha × Achigã × Lixo) pra seg 07/12 12:00, AGUARDANDO. Ainda dá pra usar: pescas 1115 (outros ângulos), ED38 loja noturna, 1026 elevador, D4F7 lago de peixes.
 - Bom dia 02/12: auditoria ok (068–073 agendados), sem gravação nova. 074–082 ainda AGUARDANDO (sex 04 a dom 06) — cobrei aprovação até 03/12.
 - Bom dia 01/12: auditoria ok (065–073 sem problema), fila do Vitor ok (071–073 pedidos), rotinas ok, Drive sem gravação nova (6 arquivos do lote 1130 eram reenvios). Aguardando aprovação: 074–082.
 - 01/12 (2ª rodada): ela pediu pra extrair TUDO das gravações. Fiz p074v–p082v (Festival de Gelo, lulas, Krobus) pra 04–06/12, AGUARDANDO. Cota do TTS flash acabou: usei NARR_MODELO=gemini-2.5-pro-preview-tts (fala mais devagar; no 076 tirei silêncio e usei velocidade 1.25). Tirei 049v–063v do painel (já postados). Ainda dá pra explorar: Feira (clipes 1109), pesca no píer/rio (1115), ED38 loja noturna, 1026 elevador da Caveira, D4F7 Lago de peixes.
