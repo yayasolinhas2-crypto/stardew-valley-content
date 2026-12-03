@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Bom dia 03/12: auditoria ok. 074–083 APROVADOS e na fila desde 03/12 madrugada, mas o Vitor ainda não agendou (1º sai sex 04 12:00 BRT) — pedi pra Yasmin avisar o Vitor. Novelinha (plantações com rostinho, estilo frutas de IA): ela escolheu; aguardando OK do custo (sugeri vídeo sem som + vozes grátis, ~US$ 2/ep., teto US$ 2). 1 imagem de teste gerada (posts/084).
 - Pauta 02/12: sem gravação nova (sem episódio). Fiz p083v (pescas de outono do lote 1115: Salmão Híbrido × Sardinha × Achigã × Lixo) pra seg 07/12 12:00, AGUARDANDO. Ainda dá pra usar: pescas 1115 (outros ângulos), ED38 loja noturna, 1026 elevador, D4F7 lago de peixes.
 - Bom dia 02/12: auditoria ok (068–073 agendados), sem gravação nova. 074–082 ainda AGUARDANDO (sex 04 a dom 06) — cobrei aprovação até 03/12.
 - Bom dia 01/12: auditoria ok (065–073 sem problema), fila do Vitor ok (071–073 pedidos), rotinas ok, Drive sem gravação nova (6 arquivos do lote 1130 eram reenvios). Aguardando aprovação: 074–082.
