@@ -1,10 +1,231 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-12-02",
-    "pedido": "Obrigado: p071v–p073v marcados como agendados no painel. Fila vazia por enquanto; p074v–p082v (sex 04 a dom 06/12) aguardam aprovação da Yasmin."
+    "data": "2026-12-03 (Brasília)",
+    "pedido": "10 posts NOVOS aprovados (TikTok+Instagram, Reels): sex 04/12 p080v 12:00, p074v 17:00, p078v 19:30; sáb 05/12 p081v 13:00, p075v 17:00, p079v 20:30; dom 06/12 p077v 13:00, p082v 17:00, p076v 20:30; seg 07/12 p083v 12:00. URGENTE: o primeiro sai sexta 12:00. Mídia no repositório."
   },
-  "atualizado_em": "2026-12-01T11:10:05+00:00",
+  "atualizado_em": "2026-12-03T03:12:52+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": []
+  "posts": [
+    {
+      "id": "p080v",
+      "titulo": "Esse item custa 2 MILHÕES",
+      "quando_brasilia": "2026-12-04 12:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/080-krobus-2-milhoes/video-15x.mp4"
+      ],
+      "legenda": "Esse item custa 2 MILHÕES de ouros em Stardew Valley 😱 É o Cetro do Retorno: aponta pro céu e volta pra casa quando quiser. Na mesma loja: Catálogo do Feiticeiro (150 mil), Lareira Monstruosa (20 mil) e um pó de 20 mil que tira seu pet da fazenda pra sempre. Quem vende é o Krobus, no Esgoto, e abre todo dia. Comenta CETRO e manda pra amiga que juntaria os 2 milhões!\nVocê compraria?\n#stardewvalley #stardew #krobus #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta CETRO: você gastaria 2 milhões nisso?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/080-krobus-2-milhoes/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p074v",
+      "titulo": "3 erros que fazem você PERDER",
+      "quando_brasilia": "2026-12-04 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/074-erros-pesca-no-gelo/video-15x.mp4"
+      ],
+      "legenda": "3 erros que fazem você PERDER a pesca no gelo pro Willy 🎣❄️ 1) pescar no rio: só vale o lago e a lagoa; 2) o último peixe no fim do tempo só conta se a animação terminar; 3) lá não dá pra usar sua isca nem equipamento. E peixe do festival não dá experiência! Comenta WILLY e manda pra amiga que perdeu por um peixe!\nVocê já perdeu pro Willy?\n#stardewvalley #festivaldegelo #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta WILLY: você já perdeu por um peixe?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/074-erros-pesca-no-gelo/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p078v",
+      "titulo": "Eles se conheceram AQUI",
+      "quando_brasilia": "2026-12-04 19:30",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/078-evelyn-e-george/video-15x.mp4"
+      ],
+      "legenda": "O George e a Evelyn se conheceram NESTE festival 🥹❄️ Ele acertou ela com uma bola de neve no Festival de Gelo e veio ver se ela estava bem. Hoje ele reclama que a esposa arrastou ele pro frio… mas foi! Comenta AMOR e manda pro seu par que te arrasta pros lugares!\nQual casal de Stardew é o mais fofo?\n#stardewvalley #stardew #festivaldegelo #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta AMOR: qual casal de Stardew é o mais fofo?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/078-evelyn-e-george/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p081v",
+      "titulo": "Toda SEXTA o Krobus vende isso",
+      "quando_brasilia": "2026-12-05 13:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/081-krobus-dia-da-semana/video-15x.mp4"
+      ],
+      "legenda": "Toda SEXTA o Krobus vende um aspersor de irídio por 10 mil! 💧 A loja dele muda um item por dia: seg gosma (10), ter geodo especial (300), qua peixe ou ímã (200), qui sementes misturadas (30), sex aspersor de irídio (10 mil), sáb prato aleatório, dom asa de morcego (30). Salva essa lista! Comenta SEXTA e manda pra amiga que vive sem aspersor!\nQual dia você vai lá?\n#stardewvalley #stardew #krobus #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta SEXTA: qual dia você vai no Krobus?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/081-krobus-dia-da-semana/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p075v",
+      "titulo": "Faça isso ANTES do festival",
+      "quando_brasilia": "2026-12-05 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/075-antes-do-festival-das-lulas/video-15x.mp4"
+      ],
+      "legenda": "Cuidado: no festival das lulas seus animais podem passar FOME! 🦑 O tempo passa e o jogo não alimenta seus bichos. Antes de ir: garante a comida, leva isca selvagem (pode vir 2 lulas e as duas contam) e uma máquina de isca. As lojas da praia ficam abertas e um baú deixado na areia continua lá. Comenta PRAIA e manda pra amiga que vai no festival esse inverno!\nVocê já esqueceu dos animais?\n#stardewvalley #squidfest #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta PRAIA: você já esqueceu de alimentar os bichos?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/075-antes-do-festival-das-lulas/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p079v",
+      "titulo": "Os moradores SINCEROS no gelo",
+      "quando_brasilia": "2026-12-05 20:30",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/079-moradores-sinceros-gelo/video-15x.mp4"
+      ],
+      "legenda": "Os moradores de Stardew são MUITO sinceros no Festival de Gelo 😂 O Shane queria um festival de pizza, o Alex só pensa na primavera, a Maru não é criativa com boneco de neve, a Abigail fez um capanga de neve, a Haley acha a neve divertida e o Vincent jura que viu um peixe. Comenta NEVE: qual morador é você no inverno?\n#stardewvalley #stardew #festivaldegelo #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta NEVE: qual morador é você no inverno?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/079-moradores-sinceros-gelo/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p077v",
+      "titulo": "A lula SÓ aparece à noite",
+      "quando_brasilia": "2026-12-06 13:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/077-lula-so-a-noite/video-15x.mp4"
+      ],
+      "legenda": "A lula SÓ aparece à noite em Stardew Valley 🦑🌙 (fora do festival): inverno, no mar, das 18h às 2h, chuva ou sol. Vai de 30 a 124 cm. No tanque de peixes ela dá TINTA de lula em vez de ova, vira lula frita (receita da Jodi por carta) e o Willy pede uma no dia 2 de inverno (paga 800). Comenta TINTA e manda pra amiga que só pesca de dia!\nVocê já pescou lula?\n#stardewvalley #pescastardew #lula #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta TINTA: você já pescou lula?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/077-lula-so-a-noite/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p082v",
+      "titulo": "Dá pra morar com um MONSTRO",
+      "quando_brasilia": "2026-12-06 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/082-morar-com-krobus/video-15x.mp4"
+      ],
+      "legenda": "Dá pra MORAR com um monstro em Stardew Valley, sem casar! 👻 O Krobus vira seu colega de casa: só se você for solteira, ele muda 3 dias depois de aceitar um pingente, ganha um quarto só dele, abraça em vez de beijar e nunca fica com ciúme. Mas filho não dá. E ele só sai de casa em dia de chuva. Comenta KROBUS e manda pra amiga que moraria com um monstro!\nVocê moraria?\n#stardewvalley #stardew #krobus #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta KROBUS: você moraria com ele?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/082-morar-com-krobus/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p076v",
+      "titulo": "O dia MAIS FÁCIL do festival",
+      "quando_brasilia": "2026-12-06 20:30",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/076-dia-1-festival-lulas/video-15x.mp4"
+      ],
+      "legenda": "O 1º dia do festival das lulas é MAIS FÁCIL que o 2º 🦑 Dia 12: 1 lula = 20 iscas de luxo; 3 = um prato + sementes ou caixas misteriosas; 5 = pérola + 3 cafés; 8 = prêmio máximo. No dia 13 a conta zera e precisa de 2, 5, 7 e 10. Comenta PÉROLA e manda pra amiga que deixa tudo pro último dia!\nVocê vai no 1º ou no 2º dia?\n#stardewvalley #squidfest #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta PÉROLA: você vai no 1º ou no 2º dia?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/076-dia-1-festival-lulas/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p083v",
+      "titulo": "O peixe do rio que vale 4x MAIS",
+      "quando_brasilia": "2026-12-07 12:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/083-peixe-do-rio-vale-mais/video-15x.mp4"
+      ],
+      "legenda": "Esse peixe do RIO vale quase 4x uma sardinha em Stardew Valley 🎣 O Salmão Híbrido (rio, outono e inverno, 6h às 19h) vale 150 ouros. A sardinha do mar vale 40 e o achigã-pequeno do rio vale 50 (a qualquer hora). Lixo vira pedra, carvão ou minério de ferro na máquina de reciclar. E guarda um Salmão Híbrido pro pacote de peixes de rio! Comenta RIO e manda pra amiga que só pesca no mar!\nVocê pesca mais no rio ou no mar?\n#stardewvalley #pescastardew #dicasstardewvalley #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta RIO: você pesca mais no rio ou no mar?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/083-peixe-do-rio-vale-mais/video-capa.jpg"
+      }
+    }
+  ]
 }
