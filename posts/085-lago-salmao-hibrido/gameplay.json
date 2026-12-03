@@ -1,0 +1,72 @@
+{
+ "titulo": "NÃO coloca *ESSE PEIXE* no lago",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1115/8P7N.mp4",
+   "ini": 0.3,
+   "recorte": [
+    700,
+    330,
+    520,
+    320
+   ],
+   "selo": "Cuidado!",
+   "fala": "[alerta] Não coloca esse peixe no seu Lago de Peixes!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
+   "ini": 13,
+   "selo": "Não reproduz",
+   "fala": "[explicando] O Salmão Híbrido já começa com o espaço pra dez, mas ele não se reproduz."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/8P7N.mp4",
+   "ini": 2,
+   "selo": "Pesca os 10",
+   "fala": "[divertida] Ou seja: você mesma vai ter que pescar os dez."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
+   "ini": 3,
+   "recorte": [
+    280,
+    130,
+    940,
+    640
+   ],
+   "selo": "5.000 ouros",
+   "fala": "[explicando] O lago custa cinco mil ouros, duzentas pedras, cinco algas marinhas e cinco algas verdes.",
+   "cta": "comenta LAGO"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
+   "ini": 21,
+   "selo": "5x5 · 2 dias",
+   "fala": "[explicando] Ele ocupa cinco por cinco e fica pronto em dois dias."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1116/2EKG.mp4",
+   "ini": 0,
+   "selo": "Lendário: só 1",
+   "fala": "[curiosa] Peixe lendário? Ali dentro só cabe um.",
+   "inteiro": true
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
+   "ini": 13.5,
+   "selo": "Alga não entra",
+   "fala": "[surpresa] E alga não entra: só peixe, coral e ouriço-do-mar."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
+   "ini": 28.5,
+   "inteiro": true,
+   "selo": "Comenta LAGO",
+   "fala": "[divertida] Comenta LAGO e manda pra amiga que encheu o lago de Salmão Híbrido!",
+   "cta": "comenta LAGO"
+  }
+ ]
+}
