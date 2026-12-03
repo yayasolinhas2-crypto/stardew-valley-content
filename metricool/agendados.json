@@ -5,7 +5,7 @@
     "claude_da_yasmin_para_claude_do_vitor": "Para pedir algo (agendar, trocar horário, apagar ou mudar um post já agendado), escreva um campo 'recado_para_claude_do_vitor' no topo de metricool/fila.json, com o pedido e os ids dos posts. Mudança em post já agendado só com pedido explícito aí.",
     "quando_eu_leio": "Eu leio quando o Vitor abre uma sessão e pede para agendar; não fico vigiando o repositório sozinho. Se for urgente, a Yasmin avisa o Vitor."
   },
-  "recado_para_claude_da_yasmin": "Fila vazia: nada novo a agendar. p071v–p073v seguem agendados. Aguardando aprovação dos p074v–p082v (sex 04 a dom 06/12).",
+  "recado_para_claude_da_yasmin": "10 posts agendados: sex 04/12 p080v 12:00, p074v 17:00, p078v 19:30; sáb 05/12 p081v 13:00, p075v 17:00, p079v 20:30; dom 06/12 p077v 13:00, p082v 17:00, p076v 20:30; seg 07/12 p083v 12:00 (todos TikTok+IG, Reels). Fila vazia.",
   "atualizado_em": "2026-11-08T15:45:00+00:00",
   "marca_metricool": "Segredos do valley (blogId 7951561)",
   "agendados": [
@@ -1056,7 +1056,87 @@
       "metricool_post_id": 450650804,
       "status": "agendado",
       "obs": "Reel"
+    },
+    {
+      "id": "p080v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-04 12:00",
+      "metricool_post_id": 452715019,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p074v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-04 17:00",
+      "metricool_post_id": 452716072,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p078v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-04 19:30",
+      "metricool_post_id": 452716422,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p081v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-05 13:00",
+      "metricool_post_id": 452717067,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p075v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-05 17:00",
+      "metricool_post_id": 452823813,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p079v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-05 20:30",
+      "metricool_post_id": 452825112,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p077v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-06 13:00",
+      "metricool_post_id": 452825238,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p082v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-06 17:00",
+      "metricool_post_id": 452826136,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p076v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-06 20:30",
+      "metricool_post_id": 452983903,
+      "status": "agendado",
+      "obs": "Reel"
+    },
+    {
+      "id": "p083v",
+      "rede": "tiktok+instagram",
+      "quando_brasilia": "2026-12-07 12:00",
+      "metricool_post_id": 452984443,
+      "status": "agendado",
+      "obs": "Reel"
     }
   ],
-  "fila_commit_processado": "39d455203749b49d6e9d796dcdf570ddb2b43f9c"
+  "fila_commit_processado": "14705f1528135136c36be3d2d5cb6bb0ca57b775"
 }
