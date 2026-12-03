@@ -37,7 +37,9 @@ def main(post):
             r = c.get('recorte')   # [x,y,w,h] do quadro original (ex.: só a caixa de diálogo, pra ler grande)
             rec = f'crop={r[2]}:{r[3]}:{r[0]}:{r[1]},scale=1080:-2:flags=neighbor' if r else 'scale=1080:608:flags=neighbor'
             oy = int(780 - (1080 * r[3] / r[2]) / 2) if r else 380
-            if c.get('inteiro') or r:   # cena com diálogo/menu: mostra o quadro inteiro (a prova) em cima da própria cena ampliada e escurecida
+            if c.get('vertical'):   # cena já em 9:16 (ex.: imagem animada da novelinha): só ajusta ao quadro
+                fc = f'[0:v]tpad=stop_mode=clone:stop_duration=60,scale=1080:1920,setsar=1,fps={FPS},format=yuv420p[v];'
+            elif c.get('inteiro') or r:   # cena com diálogo/menu: mostra o quadro inteiro (a prova) em cima da própria cena ampliada e escurecida
                 fc = (f'[0:v]tpad=stop_mode=clone:stop_duration=60,split[a][b];[a]crop={cw}:{ch}:{cx}:{cy},scale=1080:1920:flags=neighbor,boxblur=18:2,eq=brightness=-0.25[bg];'
                       f'[b]{rec}[g];[bg][g]overlay=0:{oy},setsar=1,fps={FPS},format=yuv420p[v];')
             elif ABERTO:   # pedido da Yasmin (22/11): menos zoom — mostra ~60% da largura do jogo numa faixa grande, fundo = a própria cena desfocada
