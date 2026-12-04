@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- 04/12 tarde: prints da semana chegaram (IG 534, TikTok 43). ESTRATÉGIA v3 em PRIORIDADES.md: TikTok = 2 guias em fotos/dia. Feitos p087c (Caveira), p088c (galpão), p089c (coisas que eu queria saber 4) pra sáb 05 09:00/15:00 e dom 06 09:00, AGUARDANDO.
 - 04/12: NOVELINHA ep. 1 (p084v) pronto, AGUARDANDO (qua 09/12 19:30). Vídeo IA = Gemini Omni pela Interactions API (POST v1beta/interactions, model gemini-omni-flash-preview, input [image, text], generation_config.video_config.task=image_to_video; volta mp4 720x1280 5 s em base64 em steps[].content[].data; ~28.960 tokens de vídeo por clipe). Docs do Google bloqueados na rede (ai.google.dev). Custo do teste estimado US$ 1,10–1,70. gameplay.py ganhou cena 'vertical' e 'cta_top'.
 - Pauta 04/12: sem gravação nova. Fiz p086v (8 espantalhos raros) pra qua 09/12 12:00, AGUARDANDO.
 - Bom dia 04/12 (sex): auditoria ok, tudo agendado até ter 08/12 (085 aprovado e na fila). Pedi prints da semana. Sem gravação nova. Novelinha aguarda OK de custo.

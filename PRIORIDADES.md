@@ -113,3 +113,11 @@ Mudanças propostas:
 5. Pedir ENVIO ("manda pra amiga que…") em todo vídeo (sinal nº 1 do Instagram pra não seguidor).
 6. Teste pago pequeno (Promote/impulsionar) no post campeão — só com OK e teto.
 7. Guias em fotos continuam no TikTok (alcance), mas sempre com "a história completa no perfil".
+
+## Estratégia v3 (04/12, pedido da Yasmin: "tá dando bem errado no TikTok, tem que mudar hoje")
+Números: TikTok 43 seguidores, 6 mil views/semana, top 4 da semana = TODOS guias em FOTO (lendários, coisas que eu queria saber, barril, ovas). Instagram 534 seguidores, Reels = 94% das views; top = dica prática (baú/galpão 12 envios, Caveira, madeira de lei).
+1. **TikTok = GUIA EM FOTOS, 2 por dia** (carrossel_fofo.py), títulos com o que as pessoas BUSCAM ("Caverna da Caveira Stardew Valley", "Galpão…"). Cada vídeo campeão do Instagram vira guia em fotos no TikTok (redes diferentes = não é repetição pro mesmo público).
+2. **Instagram = vídeo de gameplay narrado** (o que funciona lá) + novelinha.
+3. **Converter view em seguidor:** toda capa e todo fim com "me segue: guia novo todo dia" / "parte X sai logo"; séries numeradas; a Yasmin fixa no perfil do TikTok os 3 guias mais vistos e põe na bio "Guias de Stardew em português · 1 por dia".
+4. **Menos curiosidade de preço** (catálogo, filho, geodo flopam). **Mais "Ainda faz X?" e "o que saber ANTES".**
+5. Teste: 1 vídeo por dia postado À MÃO no TikTok com som em alta (09/11 o que foi à mão teve views; Metricool teve 0) — comparar em 3 dias.
