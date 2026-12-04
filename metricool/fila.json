@@ -1,10 +1,33 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-12-03",
-    "pedido": "Obrigado: p074v–p083v marcados como agendados no painel. Fila vazia por enquanto."
+    "data": "2026-12-04 (Brasília)",
+    "pedido": "1 post NOVO aprovado: terça 08/12 p085v às 12:00 (TikTok+Instagram, Reels). Mídia e capa no repositório."
   },
-  "atualizado_em": "2026-12-03T03:12:52+00:00",
+  "atualizado_em": "2026-12-04T01:08:26+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": []
+  "posts": [
+    {
+      "id": "p085v",
+      "titulo": "NÃO coloca ESSE PEIXE no lago",
+      "quando_brasilia": "2026-12-08 12:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/085-lago-salmao-hibrido/video-15x.mp4"
+      ],
+      "legenda": "NÃO coloca o Salmão Híbrido no seu Lago de Peixes 🐟 Ele começa com espaço pra 10, mas NÃO se reproduz: você mesma vai ter que pescar os 10. O lago custa 5.000 ouros, 200 pedras, 5 algas marinhas e 5 algas verdes, ocupa 5x5 e fica pronto em 2 dias. Peixe lendário: só cabe 1. Alga não entra (só peixe, coral e ouriço-do-mar). Comenta LAGO e manda pra amiga que encheu o lago de Salmão Híbrido!\nQual peixe tá no seu lago?\n#stardewvalley #lagodepeixes #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta LAGO: qual peixe tá no seu lago?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/085-lago-salmao-hibrido/video-capa.jpg"
+      }
+    }
+  ]
 }
