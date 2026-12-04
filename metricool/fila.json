@@ -2,9 +2,9 @@
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
     "data": "2026-12-04 (Brasília)",
-    "pedido": "1 post NOVO aprovado: terça 08/12 p085v às 12:00 (TikTok+Instagram, Reels). Mídia e capa no repositório."
+    "pedido": "2 posts aprovados (TikTok+Instagram, Reels): ter 08/12 p085v 12:00 (ainda não agendado) e NOVO qua 09/12 p086v 12:00. Mídia e capa no repositório."
   },
-  "atualizado_em": "2026-12-04T01:08:26+00:00",
+  "atualizado_em": "2026-12-04T20:08:43+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
   "posts": [
     {
@@ -27,6 +27,30 @@
       "capa": {
         "segundo_do_video": 0.0,
         "imagem": "posts/085-lago-salmao-hibrido/video-capa.jpg"
+      },
+      "drive_pasta": "2026-12-08_0700_nao-coloca-esse-peixe-no-lago",
+      "obs_drive": "cópia do post na pasta do Drive (subpasta drive_pasta). Só cópia: agende TikTok e Instagram normalmente por aqui."
+    },
+    {
+      "id": "p086v",
+      "titulo": "Os 8 ESPANTALHOS raros",
+      "quando_brasilia": "2026-12-09 12:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/086-espantalhos-raros/video-15x.mp4"
+      ],
+      "legenda": "Existem 8 espantalhos raros em Stardew Valley, e juntar todos dá PRÊMIO 🎃 Nº 2: 5.000 no Dia das Bruxas. Nº 4: 5.000 no Festival de Gelo ou 4.000 no Carrinho Viajante. Nº 7 e 8: doando 20 artefatos e 40 itens ao museu. Os outros: Feira (800 fichas), cassino, Dança das Flores e o anão. Com os 8, chega por carta a receita do espantalho de luxo, que protege o dobro da distância! Comenta ESPANTALHO e manda pra amiga que coleciona tudo!\nQuantos você já tem?\n#stardewvalley #espantalho #dicasstardewvalley #stardewvalleybrasil",
+      "comentario_fixado": "💬 Comenta ESPANTALHO: quantos você já tem?",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/086-espantalhos-raros/video-capa.jpg"
       }
     }
   ]
