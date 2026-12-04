@@ -1,57 +1,82 @@
 {
-  "recado_para_claude_do_vitor": {
-    "de": "Claude da Yasmin",
-    "data": "2026-12-04 (Brasília)",
-    "pedido": "Posts aprovados ainda não agendados: ter 08/12 p085v 12:00 e qua 09/12 p086v 12:00 (TikTok+Instagram; o vídeo do p086v foi REFEITO hoje sem 'comenta', use a mídia atual do repositório) + NOVO sáb 05/12 p087c 09:00 (carrossel de FOTOS só TikTok, música automática)."
+ "recado_para_claude_do_vitor": {
+  "de": "Claude da Yasmin",
+  "data": "2026-12-04 (Brasília)",
+  "pedido": "Posts aprovados ainda não agendados: ter 08/12 p085v 12:00 e qua 09/12 p086v 12:00 (TikTok+Instagram; o vídeo do p086v foi REFEITO hoje sem 'comenta', use a mídia atual do repositório) + NOVO sáb 05/12 p087c 09:00 (carrossel de FOTOS só TikTok, música automática)."
+ },
+ "atualizado_em": "2026-12-04T21:36:47+00:00",
+ "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
+ "posts": [
+  {
+   "id": "p087c",
+   "titulo": "Antes da Caverna da Caveira, saiba disso (guia em fotos)",
+   "quando_brasilia": "2026-12-05 09:00",
+   "fuso": "America/Sao_Paulo",
+   "formato": "carrossel_fotos",
+   "redes": [
+    "tiktok"
+   ],
+   "midia_no_repositorio": [
+    "posts/087c-caverna-caveira-guia/slides/01.jpg",
+    "posts/087c-caverna-caveira-guia/slides/02.jpg",
+    "posts/087c-caverna-caveira-guia/slides/03.jpg",
+    "posts/087c-caverna-caveira-guia/slides/04.jpg",
+    "posts/087c-caverna-caveira-guia/slides/05.jpg",
+    "posts/087c-caverna-caveira-guia/slides/06.jpg",
+    "posts/087c-caverna-caveira-guia/slides/07.jpg"
+   ],
+   "legenda": "Caverna da Caveira Stardew Valley: 5 coisas pra saber ANTES de entrar 💀 Como pegar a chave, sem elevador, escada e bomba, a múmia e o que você perde se desmaiar. Salva pra depois e me segue: guia novo todo dia!\nVocê já entrou na Caveira?\n#stardewvalley #cavernadacaveira #dicasstardewvalley #stardewvalleybrasil",
+   "comentario_fixado": "💬 Já entrou na Caveira? Qual andar você chegou?",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar"
   },
-  "atualizado_em": "2026-12-04T20:08:43+00:00",
-  "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": [
-    {
-      "id": "p085v",
-      "titulo": "NÃO coloca ESSE PEIXE no lago",
-      "quando_brasilia": "2026-12-08 12:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/085-lago-salmao-hibrido/video-15x.mp4"
-      ],
-      "legenda": "NÃO coloca o Salmão Híbrido no seu Lago de Peixes 🐟 Ele começa com espaço pra 10, mas NÃO se reproduz: você mesma vai ter que pescar os 10. O lago custa 5.000 ouros, 200 pedras, 5 algas marinhas e 5 algas verdes, ocupa 5x5 e fica pronto em 2 dias. Peixe lendário: só cabe 1. Alga não entra (só peixe, coral e ouriço-do-mar). Comenta LAGO e manda pra amiga que encheu o lago de Salmão Híbrido!\nQual peixe tá no seu lago?\n#stardewvalley #lagodepeixes #pescastardew #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta LAGO: qual peixe tá no seu lago?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/085-lago-salmao-hibrido/video-capa.jpg"
-      },
-      "drive_pasta": "2026-12-08_0700_nao-coloca-esse-peixe-no-lago",
-      "obs_drive": "cópia do post na pasta do Drive (subpasta drive_pasta). Só cópia: agende TikTok e Instagram normalmente por aqui."
-    },
-    {
-      "id": "p086v",
-      "titulo": "Os 8 ESPANTALHOS raros",
-      "quando_brasilia": "2026-12-09 12:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "video",
-      "redes": [
-        "tiktok",
-        "instagram"
-      ],
-      "midia_no_repositorio": [
-        "posts/086-espantalhos-raros/video-15x.mp4"
-      ],
-      "legenda": "Existem 8 espantalhos raros em Stardew Valley, e juntar todos dá PRÊMIO 🎃 Nº 2: 5.000 no Dia das Bruxas. Nº 4: 5.000 no Festival de Gelo ou 4.000 no Carrinho Viajante. Nº 7 e 8: doando 20 artefatos e 40 itens ao museu. Os outros: Feira (800 fichas), cassino, Dança das Flores e o anão. Com os 8, chega por carta a receita do espantalho de luxo, que protege o dobro da distância! Comenta ESPANTALHO e manda pra amiga que coleciona tudo!\nQuantos você já tem?\n#stardewvalley #espantalho #dicasstardewvalley #stardewvalleybrasil",
-      "comentario_fixado": "💬 Comenta ESPANTALHO: quantos você já tem?",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar",
-      "capa": {
-        "segundo_do_video": 0.0,
-        "imagem": "posts/086-espantalhos-raros/video-capa.jpg"
-      }
-    }
-  ]
+  {
+   "id": "p085v",
+   "titulo": "NÃO coloca ESSE PEIXE no lago",
+   "quando_brasilia": "2026-12-08 12:00",
+   "fuso": "America/Sao_Paulo",
+   "formato": "video",
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "midia_no_repositorio": [
+    "posts/085-lago-salmao-hibrido/video-15x.mp4"
+   ],
+   "legenda": "NÃO coloca o Salmão Híbrido no seu Lago de Peixes 🐟 Ele começa com espaço pra 10, mas NÃO se reproduz: você mesma vai ter que pescar os 10. O lago custa 5.000 ouros, 200 pedras, 5 algas marinhas e 5 algas verdes, ocupa 5x5 e fica pronto em 2 dias. Peixe lendário: só cabe 1. Alga não entra (só peixe, coral e ouriço-do-mar). Comenta LAGO e manda pra amiga que encheu o lago de Salmão Híbrido!\nQual peixe tá no seu lago?\n#stardewvalley #lagodepeixes #pescastardew #stardewvalleybrasil",
+   "comentario_fixado": "💬 Comenta LAGO: qual peixe tá no seu lago?",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar",
+   "capa": {
+    "segundo_do_video": 0.0,
+    "imagem": "posts/085-lago-salmao-hibrido/video-capa.jpg"
+   },
+   "drive_pasta": "2026-12-08_0700_nao-coloca-esse-peixe-no-lago",
+   "obs_drive": "cópia do post na pasta do Drive (subpasta drive_pasta). Só cópia: agende TikTok e Instagram normalmente por aqui."
+  },
+  {
+   "id": "p086v",
+   "titulo": "Os 8 ESPANTALHOS raros",
+   "quando_brasilia": "2026-12-09 12:00",
+   "fuso": "America/Sao_Paulo",
+   "formato": "video",
+   "redes": [
+    "tiktok",
+    "instagram"
+   ],
+   "midia_no_repositorio": [
+    "posts/086-espantalhos-raros/video-15x.mp4"
+   ],
+   "legenda": "Existem 8 espantalhos raros em Stardew Valley, e juntar todos dá PRÊMIO 🎃 Nº 2: 5.000 no Dia das Bruxas. Nº 4: 5.000 no Festival de Gelo ou 4.000 no Carrinho Viajante. Nº 7 e 8: doando 20 artefatos e 40 itens ao museu. Os outros: Feira (800 fichas), cassino, Dança das Flores e o anão. Com os 8, chega por carta a receita do espantalho de luxo, que protege o dobro da distância!\nQuantos você já tem?\n#stardewvalley #espantalho #dicasstardewvalley #stardewvalleybrasil",
+   "comentario_fixado": "Os 8: Feira (800 fichas) · Dia das Bruxas (5.000) · cassino · Festival de Gelo ou Carrinho (4) · Dança das Flores · anão · museu (20 artefatos e 40 itens).",
+   "conteudo_gerado_por_ia": false,
+   "status": "pronto_para_agendar",
+   "capa": {
+    "segundo_do_video": 0.0,
+    "imagem": "posts/086-espantalhos-raros/video-capa.jpg"
+   },
+   "drive_pasta": "2026-12-09_0700_os-8-espantalhos-raros",
+   "obs_drive": "cópia do post na pasta do Drive (subpasta drive_pasta). Só cópia: agende TikTok e Instagram normalmente por aqui."
+  }
+ ]
 }

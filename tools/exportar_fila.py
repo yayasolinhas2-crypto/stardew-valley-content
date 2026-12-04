@@ -23,7 +23,7 @@ for f in sorted(glob.glob(sys.argv[1]+'/*.json')):
     if orig.get('status')!='negado': pid=p['alternativa_de']+'→'+pid
   quando=dt.datetime.fromisoformat(f"{p['data']}T{p['hora']}:00-03:00")
   if quando<agora:continue
-  base=DIR.get(p['num'][:3]) or os.path.basename(sorted(glob.glob(f"posts/{p['num'][:3]}-*"))[0]);video=bool(p.get('video'))
+  base=DIR.get(p['num'][:3]) or os.path.basename(sorted(glob.glob(f"posts/{p['num'][:3]}*-*"))[0]);video=bool(p.get('video'))
   midia=[p['video_repo']] if p.get('video_repo') else [f'posts/{base}/video-15x.mp4'] if video else [f'posts/{base}/slides/{os.path.basename(s)}' for s in p['slides']]
   for m in midia: assert os.path.exists(m),m
   ia='IA' in p.get('titulo','') or 'IA' in p.get('categoria','')
