@@ -121,3 +121,5 @@ Números: TikTok 43 seguidores, 6 mil views/semana, top 4 da semana = TODOS guia
 3. **Converter view em seguidor:** toda capa e todo fim com "me segue: guia novo todo dia" / "parte X sai logo"; séries numeradas; a Yasmin fixa no perfil do TikTok os 3 guias mais vistos e põe na bio "Guias de Stardew em português · 1 por dia".
 4. **Menos curiosidade de preço** (catálogo, filho, geodo flopam). **Mais "Ainda faz X?" e "o que saber ANTES".**
 5. Teste: 1 vídeo por dia postado À MÃO no TikTok com som em alta (09/11 o que foi à mão teve views; Metricool teve 0) — comparar em 3 dias.
+
+- 04/12: SEM pedido de comentário (regra da Yasmin). Fim do vídeo = pergunta natural ou 'continua…'/'me segue'. Comentário fixado só se for informação útil, nunca 'comenta X'.

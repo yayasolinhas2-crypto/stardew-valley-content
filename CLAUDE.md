@@ -69,6 +69,7 @@ Grave as respostas num bloco **"Perfil da Yasmin"** e atualize sempre que ela ap
 - **Duração de 20 a 35 s**, sem introdução. Antecipe um gostinho da entrega e guarde o melhor para o fim.
 - **Re-gancho no meio** ("essa é legalzinha… mas a próxima…"). É onde a atenção cai.
 - **Final que conversa com o começo**, para incentivar reassistir.
+- **CTA (regra da Yasmin, 04/12): NADA de "comenta PALAVRA", "comenta aqui" ou pedido de comentário, nem comentário fixado pedindo comentário. Ela não vai responder e não gosta.** No fim, no máximo uma pergunta natural ou "me segue/continua". O resto abaixo é histórico do Vitor.
 - **CTA** com uma ação só:
   - Fórmula que funcionou: "**Comenta PALAVRA** e me segue que eu te mando [brinde]".
   - **Coloque o CTA no meio também**, não só no fim. Esse foi o maior aprendizado de comentários, porque a maioria sai antes do final.

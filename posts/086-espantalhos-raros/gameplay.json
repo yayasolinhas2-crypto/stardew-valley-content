@@ -45,8 +45,7 @@
     700
    ],
    "selo": "Nº 4 · Carrinho",
-   "fala": "[surpresa] ...ou quatro mil no Carrinho Viajante!",
-   "cta": "comenta ESPANTALHO"
+   "fala": "[surpresa] ...ou quatro mil no Carrinho Viajante!"
   },
   {
    "src": "gravacoes/bruto/novas/1115/1RWA.mp4",
@@ -70,9 +69,8 @@
    "src": "gravacoes/bruto/novas/1122/ED38.mp4",
    "ini": 26,
    "inteiro": true,
-   "selo": "Comenta ESPANTALHO",
-   "fala": "[divertida] Comenta ESPANTALHO e manda pra amiga que coleciona tudo!",
-   "cta": "comenta ESPANTALHO"
+   "selo": "Quantos você tem?",
+   "fala": "[divertida] Quantos desses você já tem na fazenda?"
   }
  ]
 }

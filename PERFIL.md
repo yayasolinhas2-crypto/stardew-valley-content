@@ -124,6 +124,10 @@
 
 - 03–04/12: viciada nas 'historinhas de frutas de IA' (sid.fruti, historiasfrutais): quer NOVELINHA com o mundo de Stardew, animada de verdade e com continuação. Escolheu plantações com rostinho (personagens próprios). Perguntou de monetização (Instagram quase não paga por view; dinheiro vem de publi). OK pro teste com teto US$ 2 → p084v.
 
+- 04/12: ❌ NÃO QUER mais 'comenta PALAVRA'/'comenta aqui' nem nada do tipo em vídeo, legenda ou comentário fixado ('não acho legal e mesmo que a pessoa comente, não vou responder'). Novelinha: 'tem potencial, tá BEM legal', mas 'muito travado' → próximas precisam ser fluidas (sem imagem parada, sem congelar, cortes rápidos, estilo frutas). Só fazer mais 2 novelinhas DEPOIS que ela aprovar a 1ª.
+
+- 04/12: ❌ NEGOU p088c (galpão em fotos) e p089c (coisas que eu queria saber 4): 'gancho fraco · visual feio · confuso · bobo/já existe'. ✅ aprovou p087c (Caveira em fotos). ❌ NEGOU a novelinha ep.1 (p084v): 'achei muito boa a história, mas tá muito travado, tá meio pobre'. → visual do carrossel_fofo cansou; carrossel precisa de visual novo e gancho forte; novelinha precisa ser fluida/rica.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|

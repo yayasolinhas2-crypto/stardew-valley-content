@@ -23,8 +23,7 @@
    "ini": 0,
    "vertical": true,
    "selo": "35 × 750 ouros",
-   "fala": "[dramática] A Pastinaca vale trinta e cinco ouros. A Fruta-estrela? Setecentos e cinquenta.",
-   "cta": "comenta PASTINACA"
+   "fala": "[dramática] A Pastinaca vale trinta e cinco ouros. A Fruta-estrela? Setecentos e cinquenta."
   },
   {
    "src": "posts/084-novelinha-ep1-pastinaca/clipes/05.mp4",
@@ -44,9 +43,8 @@
    "src": "posts/084-novelinha-ep1-pastinaca/clipes/07.mp4",
    "ini": 4.9,
    "vertical": true,
-   "selo": "Parte 2?",
-   "fala": "[provocando] Quer a parte dois? Comenta PASTINACA e me segue!",
-   "cta": "comenta PASTINACA"
+   "selo": "Continua...",
+   "fala": "[suspense] E quem estava do lado de fora... ia mudar tudo."
   }
  ],
  "cta_top": 1340
