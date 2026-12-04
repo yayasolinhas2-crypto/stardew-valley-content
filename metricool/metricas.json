@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-11-13",
+ "atualizado_em": "2026-12-04",
  "posts": [],
  "conta": [
   {
@@ -95,6 +95,60 @@
      "onde pescar lendario": 1600
     }
    }
+  },
+  {
+   "ate": "2026-12-03",
+   "instagram_30d": {
+    "seguidores": 534,
+    "novos_liquido": 533,
+    "follows": 540,
+    "unfollows": 7,
+    "views": 27773,
+    "pessoas": 10895,
+    "views_seguidores": 6077,
+    "views_nao_seguidores": 21646,
+    "reels": 26000,
+    "posts": 1600,
+    "publico": {
+     "mulheres": 56.4,
+     "homens": 43.6,
+     "18-24": 24.6,
+     "25-34": 57.0,
+     "13-17": 0.8
+    },
+    "por_post": {
+     "Falta UMA vagem (p048v)": 1800,
+     "Ainda guarda tudo em BAÚ (p068v galpão)": 1500,
+     "Antes de entrar na Caverna da Caveira (p069v)": 1500,
+     "Madeira de lei de graça (p056v)": 1300,
+     "Prêmio escondido no labirinto (p061v)": 1200,
+     "Vagem parte 2 (p060v)": 687,
+     "Linus pediu desculpas (p063v)": 534,
+     "5 mil ouros numa árvore (p073v)": 525,
+     "Pesca no gelo (p071v)": 483,
+     "Profissão errada (p050v)": 468,
+     "Museu prêmios (p054v)": 401,
+     "Item de 2 milhões (p080v, 5h)": 369,
+     "Galinha carinho (p051v)": 343,
+     "Lula 119 cm (p072v)": 320,
+     "POV Harvey (p052v)": 303,
+     "Esgoto 1ª vez (p046v)": 288,
+     "Esgoto (p047v)": 271,
+     "Carrinho (p057v)": 265,
+     "Ovo estranho Krobus (p065v)": 263,
+     "Estátua fruta-estrela (p049v)": 250,
+     "Catálogo 110 mil (p067v)": 233,
+     "Geodo (p053v)": 228,
+     "Espada Galáxia (p058v)": 228,
+     "Filho / berçário (p070v)": 197
+    },
+    "envios_destaque": {
+     "Baú/galpão": 12,
+     "Pesca no gelo": 5,
+     "Caverna da Caveira": 4
+    }
+   },
+   "fonte": "prints da Yasmin 04/12 (metricool/prints/2026-12-04)"
   }
  ]
 }

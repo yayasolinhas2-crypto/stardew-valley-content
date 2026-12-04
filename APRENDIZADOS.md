@@ -132,3 +132,9 @@ Regra: copiar o FORMATO (enquadramento, ritmo, tipo de legenda), nunca o texto, 
 - **TetelaJoga (BR) — "Tudo que você precisa saber! parte 5" (fotos)**: 98 curtidas, 33 salvos. Série numerada de guia em fotos, moldura fofa (laço rosa, flores, galinha), título "1º - Silo antes da foice" + caixa com a dica + print. Aviso "Contains AI-generated media".
 - **AFK and Cozy Gaming (EN) — decorar a entrada da mina**: 104 curtidas, 43 salvos. CTA "vote no que você quer ver a seguir no vídeo fixado" (enquete fixada).
 - Lições: (1) 1.7 em perguntas e respostas com prova oficial = pauta quente; (2) guia em fotos com moldura fofa e numeração de série; (3) deixar o público VOTAR no próximo episódio (combina com a série diária).
+
+## Números Instagram até 03/12 (prints 04/12)
+- 534 seguidores (373 em 21/11 → ~12/dia). 27,8 mil views em 30 dias, 78% de não seguidores. Público: 56% mulheres, 57% 25–34 anos.
+- TOP: vagem pt1 1,8 mil · BAÚ/galpão 1,5 mil (12 envios, recorde) · Caverna da Caveira 1,5 mil · Madeira de lei de graça 1,3 mil · Labirinto 1,2 mil.
+- FLOP: filho/berçário 197 · geodo 228 · espada 228 · catálogo 110 mil 233.
+- REGRA que sai disso: dica PRÁTICA que resolve um problema (onde guardar, como conseguir de graça, o que saber ANTES de fazer) > curiosidade de preço/item caro. Gancho "Ainda faz X?" (identificação + erro) gera ENVIO. Série com parte 2 segura (vagem pt2 687).
