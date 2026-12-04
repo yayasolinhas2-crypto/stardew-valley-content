@@ -122,6 +122,8 @@
 
 - 01/12: 'extraia TUDO, exatamente TUDO que puder dos vídeos… faça os vídeos usando o mesmo vídeo até quando der, mas mudando a estratégia ou a fala' → REGRA: cada gravação deve render vários vídeos com ângulos diferentes (erros, história, lista, curiosidade, POV), antes de pedir gravação nova.
 
+- 03–04/12: viciada nas 'historinhas de frutas de IA' (sid.fruti, historiasfrutais): quer NOVELINHA com o mundo de Stardew, animada de verdade e com continuação. Escolheu plantações com rostinho (personagens próprios). Perguntou de monetização (Instagram quase não paga por view; dinheiro vem de publi). OK pro teste com teto US$ 2 → p084v.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|
@@ -203,6 +205,7 @@
 | Peixe do rio vale 4x mais (Salmão Híbrido 150 × Sardinha 40 × Achigã 50, lixo reciclado) | p083v (agendado, 07/12 12:00) | — |
 | Lago de Peixes: não coloca Salmão Híbrido (não reproduz), custo 5.000 + materiais, 5x5, 2 dias | p085v (agendado, 08/12 12:00) | — |
 | 8 espantalhos raros (onde comprar cada um) + espantalho de luxo | p086v (aguardando, 09/12 12:00) | — |
+| Novelinha do Vale ep. 1: A Pastinaca esquecida (IA) | p084v (aguardando, 09/12 19:30) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

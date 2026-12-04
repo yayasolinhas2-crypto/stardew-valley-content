@@ -1,0 +1,53 @@
+{
+ "titulo": "A Pastinaca *ESQUECIDA*",
+ "voz": "Sulafat",
+ "velocidade": 1.15,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/01.mp4",
+   "ini": 0,
+   "vertical": true,
+   "selo": "Episódio 1",
+   "fala": "[dramática] Ela foi a primeira missão do fazendeiro... e mesmo assim, foi esquecida."
+  },
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/03.mp4",
+   "ini": 0,
+   "vertical": true,
+   "selo": "A Fruta-estrela",
+   "fala": "[suspense] Tudo mudou quando ela chegou do deserto: a Fruta-estrela."
+  },
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/04.mp4",
+   "ini": 0,
+   "vertical": true,
+   "selo": "35 × 750 ouros",
+   "fala": "[dramática] A Pastinaca vale trinta e cinco ouros. A Fruta-estrela? Setecentos e cinquenta.",
+   "cta": "comenta PASTINACA"
+  },
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/05.mp4",
+   "ini": 0,
+   "vertical": true,
+   "selo": "Esquecida",
+   "fala": "[triste] Agora toda a água ia pra ela. E a Pastinaca? Secando no canto."
+  },
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/07.mp4",
+   "ini": 0,
+   "vertical": true,
+   "selo": "Quem é?",
+   "fala": "[suspense] Até que alguém abriu o baú... e não era o fazendeiro."
+  },
+  {
+   "src": "posts/084-novelinha-ep1-pastinaca/clipes/07.mp4",
+   "ini": 4.9,
+   "vertical": true,
+   "selo": "Parte 2?",
+   "fala": "[provocando] Quer a parte dois? Comenta PASTINACA e me segue!",
+   "cta": "comenta PASTINACA"
+  }
+ ],
+ "cta_top": 1340
+}

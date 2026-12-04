@@ -30,7 +30,7 @@ const {chromium}=require('playwright');const fs=require('fs');const path=require
    -webkit-text-stroke:14px #111;paint-order:stroke fill;text-shadow:0 8px 0 rgba(0,0,0,.45);text-transform:uppercase}
  .nativo #leg b{color:#ffd84a}.nativo #leg em{color:#ffd84a}
  .nativo .imgs{right:auto;left:50%;transform:translateX(-50%);top:430px}.nativo .imgs img{height:380px}
- .nativo .cta{right:auto;left:50%;transform-origin:center top;top:300px;margin-left:-180px}
+ .nativo .cta{right:auto;left:50%;transform-origin:center top;top:${D.ctaTop||300}px;margin-left:-180px}
  .nativo .sig{left:40px;top:1450px;font-size:30px}
  .nativo .capa{top:330px;left:40px;right:130px}
  .nativo .capa .ct{background:none;box-shadow:none;padding:0;font-family:Nun;font-weight:900;font-size:118px;line-height:1.0;color:#fff;-webkit-text-stroke:18px #111;paint-order:stroke fill;text-shadow:0 10px 0 rgba(0,0,0,.45)}
