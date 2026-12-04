@@ -201,7 +201,8 @@
 | Krobus: item de cada dia da semana (sexta = aspersor de irídio) | p081v (aguardando, 05/12 13:00) | — |
 | Morar com o Krobus (colega de casa, sem filhos) | p082v (aguardando, 06/12 17:00) | — |
 | Peixe do rio vale 4x mais (Salmão Híbrido 150 × Sardinha 40 × Achigã 50, lixo reciclado) | p083v (agendado, 07/12 12:00) | — |
-| Lago de Peixes: não coloca Salmão Híbrido (não reproduz), custo 5.000 + materiais, 5x5, 2 dias | p085v (aguardando, 08/12 12:00) | — |
+| Lago de Peixes: não coloca Salmão Híbrido (não reproduz), custo 5.000 + materiais, 5x5, 2 dias | p085v (agendado, 08/12 12:00) | — |
+| 8 espantalhos raros (onde comprar cada um) + espantalho de luxo | p086v (aguardando, 09/12 12:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

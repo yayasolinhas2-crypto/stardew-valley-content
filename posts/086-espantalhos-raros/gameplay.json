@@ -1,0 +1,78 @@
+{
+ "titulo": "Os *8 ESPANTALHOS* raros",
+ "voz": "Sulafat",
+ "velocidade": 1.5,
+ "estilo": "nativo",
+ "cenas": [
+  {
+   "src": "gravacoes/bruto/novas/1122/ED38-espantalho.mp4",
+   "ini": 0,
+   "recorte": [
+    380,
+    160,
+    1180,
+    720
+   ],
+   "selo": "8 espantalhos",
+   "fala": "[segredo] Existem oito espantalhos raros, e juntar todos dá prêmio."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/ED38-espantalho.mp4",
+   "ini": 0,
+   "inteiro": true,
+   "selo": "Nº 2 · 5.000",
+   "fala": "[explicando] O número dois: cinco mil, no Dia das Bruxas."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1130/EDD1-espantalho.mp4",
+   "ini": 0,
+   "recorte": [
+    400,
+    180,
+    1200,
+    640
+   ],
+   "selo": "Nº 4 · Festival de Gelo",
+   "fala": "[explicando] O quatro: cinco mil no Festival de Gelo..."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/2X6D-espantalho.mp4",
+   "ini": 0,
+   "recorte": [
+    440,
+    150,
+    1240,
+    700
+   ],
+   "selo": "Nº 4 · Carrinho",
+   "fala": "[surpresa] ...ou quatro mil no Carrinho Viajante!",
+   "cta": "comenta ESPANTALHO"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1115/1RWA.mp4",
+   "ini": 15,
+   "selo": "Nº 7 e 8 · Museu",
+   "fala": "[curiosa] O sete e o oito: doando vinte artefatos e quarenta itens ao museu."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/ED38.mp4",
+   "ini": 1,
+   "selo": "1, 3, 5 e 6",
+   "fala": "[explicando] Os outros: Feira, cassino, Dança das Flores e o anão."
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/ED38.mp4",
+   "ini": 20,
+   "selo": "Espantalho de luxo",
+   "fala": "[chocada] Com os oito, chega por carta o espantalho de luxo: o dobro da distância!"
+  },
+  {
+   "src": "gravacoes/bruto/novas/1122/ED38.mp4",
+   "ini": 26,
+   "inteiro": true,
+   "selo": "Comenta ESPANTALHO",
+   "fala": "[divertida] Comenta ESPANTALHO e manda pra amiga que coleciona tudo!",
+   "cta": "comenta ESPANTALHO"
+  }
+ ]
+}
