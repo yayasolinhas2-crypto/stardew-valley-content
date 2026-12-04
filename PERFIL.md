@@ -128,6 +128,8 @@
 
 - 04/12: ❌ NEGOU p088c (galpão em fotos) e p089c (coisas que eu queria saber 4): 'gancho fraco · visual feio · confuso · bobo/já existe'. ✅ aprovou p087c (Caveira em fotos). ❌ NEGOU a novelinha ep.1 (p084v): 'achei muito boa a história, mas tá muito travado, tá meio pobre'. → visual do carrossel_fofo cansou; carrossel precisa de visual novo e gancho forte; novelinha precisa ser fluida/rica.
 
+- 04/12: quer MUITO crescer no TikTok, com conteúdo PRÓPRIO pra lá ('instigante, que faça a pessoa querer ver'), copiando o que funciona lá. Crítica dos carrosséis: 'sem nexo, uma fala e uma imagem que não se conversavam' → REGRA: cada slide mostra EXATAMENTE o que o texto diz (o item, o menu, o lugar, o número na tela), senão não usa.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|
