@@ -123,3 +123,9 @@ Números: TikTok 43 seguidores, 6 mil views/semana, top 4 da semana = TODOS guia
 5. Teste: 1 vídeo por dia postado À MÃO no TikTok com som em alta (09/11 o que foi à mão teve views; Metricool teve 0) — comparar em 3 dias.
 
 - 04/12: SEM pedido de comentário (regra da Yasmin). Fim do vídeo = pergunta natural ou 'continua…'/'me segue'. Comentário fixado só se for informação útil, nunca 'comenta X'.
+
+## Estratégia v4 (04/12 noite, depois da pesquisa — ver reports/Vídeos de IA virais e Stardew.md)
+- TikTok: 2 GUIAS DE 1 PÁGINA por dia no estilo CAMPEÃO (tools/guia.js, como barril/lendários/torneirinha: ícones do jogo da wiki, tabela, números, "salva esse guia"). NÃO usar carrossel_fofo (ela negou: "visual feio", "imagem e fala não se conversam"). Série fixa "Guia de bolso Stardew #N", legenda começando pelo termo de busca (ex.: "Presentes Stardew Valley:"), 3–5 hashtags (#stardewvalley #stardewvalleybrasil #stardewvalleydicas). Temas de busca: tabela de presentes, dinheiro rápido no ano 1, cultivo por estação, minério por andar, máquinas, festivais.
+- Instagram: Reels de dica prática com gameplay dela.
+- Sem "comenta X". Meio: "♥ se não sabia"; fim: "guia novo todo dia" / "parte 2 amanhã" / "manda pra amiga que…".
+- Novelinha: refazer ep.1 fluido só com OK de orçamento (US$ 3,50–7/episódio: 8–10 clipes de 4–6 s, 1 movimento de câmera cada, usar 1,5–3 s de cada, fala com lip-sync). Comunidade de Stardew é anti-IA → manter personagens próprios (plantações), nunca aldeões do jogo, e rotular IA.
