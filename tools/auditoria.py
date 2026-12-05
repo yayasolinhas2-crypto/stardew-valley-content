@@ -41,7 +41,7 @@ for k, v in slots.items():
 for pid, p in sorted(saem.items(), key=lambda x:(x[1]['data'],x[1]['hora'])):
     f = p.get('video_repo')
     if not f:
-        num = p['num'][:3]; d = sorted(glob.glob(f'posts/{num}-*'))
+        num = p['num'][:3]; d = sorted(glob.glob(f'posts/{num}-*') or glob.glob(f'posts/{num}*-*'))
         if not d: P(f'{pid}: pasta não achada'); continue
         if not p.get('video') and p.get('slides'):   # carrossel de FOTOS (TikTok): confere os JPEG no repositório
             fotos = [f"{d[0]}/slides/{os.path.basename(x)}" for x in p['slides']]
