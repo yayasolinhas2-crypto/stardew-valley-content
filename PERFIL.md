@@ -130,6 +130,8 @@
 
 - 04/12: quer MUITO crescer no TikTok, com conteúdo PRÓPRIO pra lá ('instigante, que faça a pessoa querer ver'), copiando o que funciona lá. Crítica dos carrosséis: 'sem nexo, uma fala e uma imagem que não se conversavam' → REGRA: cada slide mostra EXATAMENTE o que o texto diz (o item, o menu, o lugar, o número na tela), senão não usa.
 
+- 05/12: OK pra 1 novelinha de teste. Pediu 'use uma história que engaje' → aprovou roteiro de triângulo amoroso (traição, corte na escolha). Feito p093v 'O noivo da Pastinaca' (alternativa do p092v). Limite: Omni 20 vídeos/dia (Tier 1). Omni às vezes transforma personagem em humano: conferir quadro a quadro.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|

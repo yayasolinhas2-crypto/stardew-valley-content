@@ -15,7 +15,7 @@ def pngs(itens, outdir):
     .c{{position:absolute;left:60px;right:150px;text-align:center;font-family:N;font-weight:900;color:#fff;-webkit-text-stroke:14px #111;paint-order:stroke fill;text-shadow:0 8px 0 rgba(0,0,0,.45);line-height:1.05}}
     .c em{{font-style:normal;color:#ffd84a}} .leg{{top:1230px;font-size:84px}} .tit{{top:330px;font-size:118px;text-transform:uppercase}}
     .serie{{position:absolute;left:60px;top:290px;font-family:N;font-weight:900;font-size:34px;color:#fff;background:#b8300f;padding:6px 16px;box-shadow:0 0 0 5px #5b2a0c}}
-    .fim{{top:820px;font-size:110px}} .ia{{position:absolute;left:60px;top:1440px;font-family:N;font-weight:900;font-size:26px;color:#fff;text-shadow:2px 2px 0 #000}}'''
+    .fim{{top:820px;font-size:110px}} .tarja{{top:560px;font-size:72px}} .ia{{position:absolute;left:60px;top:1440px;font-family:N;font-weight:900;font-size:26px;color:#fff;text-shadow:2px 2px 0 #000}}'''
     L = [{"html": f'<html><head><style>{css}</style></head><body><div style="width:1080px;height:1920px;position:relative">{corpo}</div></body></html>', "out": os.path.abspath(f'{outdir}/{nome}.png')} for nome, corpo in itens]
     json.dump(L, open(f'{outdir}/pngs.json', 'w'), ensure_ascii=False)
     run('node', os.path.join(RAIZ, 'tools/texto_png.js'), f'{outdir}/pngs.json')
@@ -43,6 +43,8 @@ def main(post):
             for j, bl in enumerate(blocos):
                 nome = f'l{k:02d}_{j}'; itens.append((nome, f'<div class="c leg">{fmt(bl)}</div>'))
                 over.append((nome, t + fa + j * step, t + fa + (j + 1) * step if j < len(blocos) - 1 else t + L))
+        if c.get('tarja'):
+            nome = f't{k:02d}'; itens.append((nome, f'<div class="c tarja">{fmt(c["tarja"])}</div>')); over.append((nome, t, t + 1.4))
         t += L
     itens += [('tit', f'<div class="serie">{html.escape(cfg["serie"])}</div><div class="c tit">{fmt(cfg["titulo"])}</div>'),
               ('fim', f'<div class="c fim">{fmt(cfg.get("fim", "Continua..."))}</div>'), ('ia', '<div class="ia">feito com IA · personagens originais</div>')]

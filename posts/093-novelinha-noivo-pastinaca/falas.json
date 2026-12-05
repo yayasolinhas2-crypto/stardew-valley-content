@@ -1,0 +1,51 @@
+{
+ "01": {
+  "texto": "Eu preciso escolher uma de vocês.",
+  "inicio": 0.0,
+  "fim": 4.9,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "02": {
+  "texto": "Você foi a primeira que eu conheci",
+  "inicio": 2.08,
+  "fim": 4.32,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "03": {
+  "texto": "Oi, melãozinho. Eu valho 750.",
+  "inicio": 0.6,
+  "fim": 4.85,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "04": {
+  "texto": "E eu valho 35, mas eu te amo.",
+  "inicio": 0.7,
+  "fim": 4.1,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "05": {
+  "texto": "Comigo você fica rico.",
+  "inicio": 0.5,
+  "fim": 2.8,
+  "sotaque_brasileiro": true,
+  "problemas": ""
+ },
+ "06": {
+  "texto": "Você me traiu!",
+  "inicio": 2.7,
+  "fim": 4.5,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "08": {
+  "texto": "Eu escolho",
+  "inicio": 1.7,
+  "fim": 3.5,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ }
+}

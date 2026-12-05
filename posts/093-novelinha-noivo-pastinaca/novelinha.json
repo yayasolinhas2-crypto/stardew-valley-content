@@ -1,0 +1,58 @@
+{
+ "titulo": "O noivo da *Pastinaca*",
+ "serie": "Novelinha do Vale · ep. 1",
+ "trilha": "assets/trilhas/outono.wav",
+ "fim": "Continua...",
+ "cenas": [
+  {
+   "clip": "clipes/06.mp4",
+   "ini": 1.6,
+   "fim": 4.85,
+   "fala": "Você me *traiu*?!",
+   "fala_ini": 2.7,
+   "fala_fim": 4.5
+  },
+  {
+   "clip": "clipes/02.mp4",
+   "ini": 1.2,
+   "fim": 4.67,
+   "fala": "Você foi a *primeira* que eu conheci.",
+   "fala_ini": 2.08,
+   "fala_fim": 4.32,
+   "tarja": "*3 dias antes*"
+  },
+  {
+   "clip": "clipes/03.mp4",
+   "ini": 0.25,
+   "fim": 5.0,
+   "fala": "Oi, *Melãozinho*. Eu valho *750*.",
+   "fala_ini": 0.6,
+   "fala_fim": 4.85
+  },
+  {
+   "clip": "clipes/04.mp4",
+   "ini": 0.35,
+   "fim": 4.45,
+   "fala": "E eu valho *35*... mas eu te *amo*.",
+   "fala_ini": 0.7,
+   "fala_fim": 4.1
+  },
+  {
+   "clip": "clipes/05.mp4",
+   "ini": 0.15,
+   "fim": 3.15,
+   "fala": "Comigo você fica *rico*.",
+   "fala_ini": 0.5,
+   "fala_fim": 2.8
+  },
+  {
+   "clip": "clipes/08.mp4",
+   "ini": 1.35,
+   "fim": 5.0,
+   "fala": "Eu *escolho*...",
+   "fala_ini": 1.7,
+   "fala_fim": 3.5,
+   "tarja": "*No dia do casamento...*"
+  }
+ ]
+}
