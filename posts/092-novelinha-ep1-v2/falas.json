@@ -1,0 +1,65 @@
+{
+ "01": {
+  "texto": "Eu fui a primeira e ele me esqueceu.",
+  "inicio": 0.0,
+  "fim": 4.88,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "02": {
+  "texto": "Quatro dias e eu já tava prontinha para ele.",
+  "inicio": 1.0,
+  "fim": 4.5,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "03": {
+  "texto": "Sai da frente, raizinha! Cheguei do deserto.",
+  "inicio": 1.4,
+  "fim": 4.6,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "04": {
+  "texto": "Eu valho 750 e você? 35.",
+  "inicio": 0.65,
+  "fim": 4.8,
+  "sotaque_brasileiro": true,
+  "problemas": ""
+ },
+ "05": {
+  "texto": "Mas ele me amava.",
+  "inicio": 1.04,
+  "fim": 3.6,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ },
+ "06": {
+  "texto": "Ai, que água fresquinha!",
+  "inicio": 2.0,
+  "fim": 4.5,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "07": {
+  "texto": "Pelo menos aqui ninguém me vê chorar.",
+  "inicio": 1.4,
+  "fim": 5.0,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "08": {
+  "texto": "Você não está sozinha, pequena.",
+  "inicio": 1.32,
+  "fim": 4.93,
+  "sotaque_brasileiro": true,
+  "problemas": null
+ },
+ "09": {
+  "texto": "Quem? Quem é você?",
+  "inicio": 1.3,
+  "fim": 4.2,
+  "sotaque_brasileiro": true,
+  "problemas": "nenhum"
+ }
+}

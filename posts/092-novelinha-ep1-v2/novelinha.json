@@ -1,0 +1,80 @@
+{
+ "titulo": "A Pastinaca *ESQUECIDA*",
+ "serie": "Novelinha do Vale · ep. 1",
+ "trilha": "assets/trilhas/outono.wav",
+ "fim": "Continua...",
+ "cenas": [
+  {
+   "clip": "clipes/01.mp4",
+   "ini": 0,
+   "fim": 5.0,
+   "fala": "Eu fui a *primeira*... e ele me *esqueceu*.",
+   "fala_ini": 0.0,
+   "fala_fim": 4.88
+  },
+  {
+   "clip": "clipes/02.mp4",
+   "ini": 0.65,
+   "fim": 4.85,
+   "fala": "Quatro dias... e eu já tava *prontinha* pra ele!",
+   "fala_ini": 1.0,
+   "fala_fim": 4.5
+  },
+  {
+   "clip": "clipes/03.mp4",
+   "ini": 1.05,
+   "fim": 4.95,
+   "fala": "Sai da frente, *raizinha*. Cheguei do *deserto*.",
+   "fala_ini": 1.4,
+   "fala_fim": 4.6
+  },
+  {
+   "clip": "clipes/04.mp4",
+   "ini": 0.3,
+   "fim": 5.0,
+   "fala": "Eu valho *750*. E você? *35*.",
+   "fala_ini": 0.65,
+   "fala_fim": 4.8
+  },
+  {
+   "clip": "clipes/05.mp4",
+   "ini": 0.69,
+   "fim": 3.95,
+   "fala": "Mas... ele me *amava*.",
+   "fala_ini": 1.04,
+   "fala_fim": 3.6
+  },
+  {
+   "clip": "clipes/06.mp4",
+   "ini": 1.65,
+   "fim": 4.85,
+   "fala": "Ai, que água *fresquinha*!",
+   "fala_ini": 2.0,
+   "fala_fim": 4.5
+  },
+  {
+   "clip": "clipes/07.mp4",
+   "ini": 1.05,
+   "fim": 5.0,
+   "fala": "Pelo menos aqui ninguém me vê *chorar*.",
+   "fala_ini": 1.4,
+   "fala_fim": 5.0
+  },
+  {
+   "clip": "clipes/08.mp4",
+   "ini": 0.97,
+   "fim": 5.0,
+   "fala": "Você não está *sozinha*, pequena.",
+   "fala_ini": 1.32,
+   "fala_fim": 4.93
+  },
+  {
+   "clip": "clipes/09.mp4",
+   "ini": 0.95,
+   "fim": 5.0,
+   "fala": "Quem... *quem é você?*",
+   "fala_ini": 1.3,
+   "fala_fim": 4.2
+  }
+ ]
+}
