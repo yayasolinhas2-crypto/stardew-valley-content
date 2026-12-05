@@ -1,0 +1,6 @@
+{"titulo":"Festivais do<br><em>inverno</em>","fita":"não perca nenhum: <b>dia</b> · o que fazer","rodape":"datas do calendário do jogo · wiki","colunas":2,"altura_cartao":440,"destaque":"NÃO PERCA",
+"cartoes":[
+ {"icone":"Glacierfish","nome":"Festival de Gelo","texto":"pesca no gelo: <b>5 peixes</b><br>ganha do Willy","num":"dia 8","altura":150,"fonte":24},
+ {"icone":"Squid","nome":"Festival das lulas","texto":"lula <b>o dia todo</b><br>na praia, com prêmios","num":"dias 12 e 13","altura":150,"fonte":24},
+ {"icone":"Pearl","nome":"Mercado Noturno","texto":"submarino <b>1.000g</b> · sereia<br>dá <b>pérola</b> · 17h às 2h","num":"dias 15 a 17","altura":150,"fonte":24,"destaque":true},
+ {"icone":"Tree_of_the_Winter_Star","nome":"Estrela Invernal","texto":"amigo secreto: carta<br>no dia <b>18</b> · presente <b>5×</b>","num":"dia 25","altura":170,"fonte":24}]}

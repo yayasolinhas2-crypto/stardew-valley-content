@@ -216,6 +216,11 @@
 | Lago de Peixes: não coloca Salmão Híbrido (não reproduz), custo 5.000 + materiais, 5x5, 2 dias | p085v (agendado, 08/12 12:00) | — |
 | 8 espantalhos raros (onde comprar cada um) + espantalho de luxo | p086v (aguardando, 09/12 12:00) | — |
 | Novelinha do Vale ep. 1: A Pastinaca esquecida (IA) | p084v (aguardando, 09/12 19:30) | — |
+| Guia de bolso: 8 espantalhos raros (foto TikTok) | p090g (sáb 05/12) | — |
+| Guia de bolso: Krobus por dia (foto TikTok) | p091g (dom 06/12) | — |
+| Novelinha: A Pastinaca esquecida v2 / O noivo da Pastinaca | p092v (09/12) / p093v (10/12) | p084v |
+| Guia de bolso: festivais do inverno (foto TikTok) | p094g (aguardando, 07/12 17:00) | — |
+| Guia de bolso: minério por andar (foto TikTok) | p095g (aguardando, 08/12 17:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 

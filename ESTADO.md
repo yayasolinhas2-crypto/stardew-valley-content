@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Pauta 05/12: novo tools/guia_grade.py (guia de 1 página a partir de guia.json). Feitos p094g (festivais do inverno) e p095g (minério por andar), AGUARDANDO. Sem gravação nova.
 - Bom dia 05/12 (sáb): Vitor sem agendar desde 03/12 (087c/090g pedidos à mão pra Yasmin; 091g, 085v, 086v, 092v, 093v na fila). Auditoria ok (consertei auditoria.py p/ pastas NNNg/NNNc). p092v tem 36,3 s (novela, aceito). Sem gravação nova.
 - 05/12: novelinhas p092v (qua 09/12 19:30, aprovada, na fila) e p093v (qui 10/12 19:30, aguardando clique). Yasmin quer ESPERAR os números delas antes de investir mais em IA. Pedir prints na sexta 11/12 e comparar.
 - 05/12: NOVELINHA v2 (p092v) pronta, AGUARDANDO (qua 09/12 19:30, substitui p084v negado). Personagens FALAM (Omni com fala pt-BR, boca sincronizada), 9 cenas cortadas no trecho falado, legenda em blocos, título e 'Continua...'. Ferramentas novas: tools/novelinha_ia.py (imagem com referência + clipe com fala) e tools/montar_novelinha.py. Custo estimado ~US$ 3,40 (teto US$ 7). Ela pediu SÓ 1 teste: não fazer ep. 2 sem OK. Painel: tirei vídeos já postados (065–080) por limite de 256 MB.

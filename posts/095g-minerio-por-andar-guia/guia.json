@@ -1,0 +1,55 @@
+{
+ "titulo": "Qual minério<br><em>em cada andar?</em>",
+ "fita": "<b>120 andares</b> · elevador a cada <b>5</b>",
+ "rodape": "Minas · wiki",
+ "colunas": 3,
+ "altura_cartao": 405,
+ "destaque": "O PRÊMIO",
+ "cartoes": [
+  {
+   "icone": "Copper_Ore",
+   "nome": "Cobre",
+   "texto": "aparece<br>desde o andar 2",
+   "num": "andar 2+",
+   "altura": 230
+  },
+  {
+   "icone": "Iron_Ore",
+   "nome": "Ferro",
+   "texto": "começa na<br>parte de gelo",
+   "num": "andar 41+",
+   "altura": 230
+  },
+  {
+   "icone": "Gold_Ore",
+   "nome": "Ouro",
+   "texto": "começa na<br>parte de lava",
+   "num": "andar 81+",
+   "altura": 230
+  },
+  {
+   "icone": "Mystic_Stone",
+   "nome": "Pedra mística",
+   "texto": "bem lá<br>no fundo",
+   "num": "andar 101+",
+   "altura": 150
+  },
+  {
+   "icone": "Stardrop",
+   "nome": "Fruta-estrela",
+   "texto": "num baú:<br>+energia máx.",
+   "num": "andar 100",
+   "altura": 150,
+   "destaque": true
+  },
+  {
+   "icone": "Skull_Key",
+   "nome": "Chave",
+   "texto": "abre a Caverna<br>da Caveira",
+   "num": "andar 120",
+   "altura": 150,
+   "destaque": true
+  }
+ ],
+ "fonte_nome": 30
+}
