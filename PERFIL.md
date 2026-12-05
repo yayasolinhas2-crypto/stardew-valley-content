@@ -132,6 +132,8 @@
 
 - 05/12: OK pra 1 novelinha de teste. Pediu 'use uma história que engaje' → aprovou roteiro de triângulo amoroso (traição, corte na escolha). Feito p093v 'O noivo da Pastinaca' (alternativa do p092v). Limite: Omni 20 vídeos/dia (Tier 1). Omni às vezes transforma personagem em humano: conferir quadro a quadro.
 
+- 05/12: gostou das 2 novelinhas ('sempre tem coisa pra melhorar'). DECISÃO: esperar os resultados de p092v (qua 09/12) e p093v (qui 10/12) antes de investir mais. Nenhum episódio novo sem OK. Na 1ª leitura de números depois de 10/12, comparar retenção/envios/seguidores das novelinhas com a média da conta.
+
 ## Temas usados (tema pode voltar com ângulo novo; título, capa e conteúdo nunca)
 | Tema | Post que vale | Removidos por repetir |
 |------|---------------|-----------------------|
