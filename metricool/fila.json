@@ -2,9 +2,9 @@
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
     "data": "2026-12-05 (Brasília)",
-    "pedido": "Novos aprovados: sáb 05/12 p087c 09:00 e p090g 15:00 (FOTO, só TikTok, música automática); dom 06/12 p091g 09:00 (FOTO, só TikTok); ter 08/12 p085v 12:00; qua 09/12 p086v 12:00 (SÓ Instagram, vídeo refeito sem 'comenta') e p092v 19:30 (novelinha, vídeo de IA: marcar 'conteúdo gerado por IA' no TikTok e 'Feito com IA' no Instagram). PEDIDO DE EDIÇÃO em post já agendado: p081v (sáb 05/12 13:00) deve sair SÓ no Instagram — apagar a versão do TikTok (o p091g cobre o mesmo tema lá)."
+    "pedido": "Nada agendado desde quinta 03/12. p087c (sáb 09:00) e p090g (sáb 15:00) a Yasmin posta À MÃO no TikTok, se ainda não tiver passado da hora: NÃO agendar esses dois se o horário já passou. Agendar: dom 06/12 p091g 09:00 (FOTO, só TikTok, música automática); ter 08/12 p085v 12:00; qua 09/12 p086v 12:00 (SÓ Instagram, vídeo refeito sem 'comenta') e p092v 19:30; NOVO qui 10/12 p093v 19:30. p092v e p093v são novelinha com vídeo de IA: marcar 'conteúdo gerado por IA' no TikTok e 'Feito com IA' no Instagram. PEDIDO DE EDIÇÃO em post já agendado: p081v (sáb 05/12 13:00) deve sair SÓ no Instagram, apagar a versão do TikTok (o p091g cobre o mesmo tema lá)."
   },
-  "atualizado_em": "2026-12-05T03:17:59+00:00",
+  "atualizado_em": "2026-12-05T11:08:20+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
   "posts": [
     {
@@ -131,6 +131,28 @@
       "capa": {
         "segundo_do_video": 0.0,
         "imagem": "posts/092-novelinha-ep1-v2/video-capa.jpg"
+      }
+    },
+    {
+      "id": "p093v",
+      "titulo": "O noivo da Pastinaca (Novelinha do Vale, ep. 1)",
+      "quando_brasilia": "2026-12-10 19:30",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/093-novelinha-noivo-pastinaca/video-15x.mp4"
+      ],
+      "legenda": "Ela descobriu a traição 3 dias antes do casamento 😭 Novelinha do Vale, episódio 1: a Pastinaca (35 ouros) x a Fruta-estrela (750 ouros). E o Melão... escolhe quem?\nPastinaca ou Fruta-estrela?\n#stardewvalley #novelinha #stardewvalleybrasil #animacao",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": true,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/093-novelinha-noivo-pastinaca/video-capa.jpg"
       }
     }
   ]
