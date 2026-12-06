@@ -2,9 +2,70 @@
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
     "data": "2026-12-06 (Brasília)",
-    "pedido": "EDITAR post já agendado p085v (ter 08/12 12:00, Metricool 455576631, TikTok+Instagram): trocar o VÍDEO pela versão nova do repositório (posts/085-lago-salmao-hibrido/video-15x.mp4, sem 'Comenta LAGO') e a LEGENDA pela do painel (sem 'Comenta'). Precisa ser antes de terça 12:00. Obs.: os créditos pré-pagos do Gemini do Vitor acabaram (erro 402) — sem eles não sai voz nova nem vídeo de IA."
+    "pedido": "1) EDITAR post já agendado p085v (ter 08/12 12:00, Metricool 455576631, TikTok+Instagram): trocar o VÍDEO pela versão nova do repositório (posts/085-lago-salmao-hibrido/video-15x.mp4, sem 'Comenta LAGO') e a LEGENDA pela da fila (sem 'Comenta'). Antes de terça 12:00. 2) NOVOS aprovados (FOTO, só TikTok, música automática): seg 07/12 p094g 17:00 e ter 08/12 p095g 17:00. Obs.: os créditos pré-pagos do Gemini do Vitor acabaram (erro 402), sem eles não sai voz nova nem vídeo de IA."
   },
-  "atualizado_em": "2026-12-05T20:08:22+00:00",
+  "atualizado_em": "2026-12-06T20:07:49+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": []
+  "posts": [
+    {
+      "id": "p094g",
+      "titulo": "Festivais do inverno (Guia de bolso Stardew)",
+      "quando_brasilia": "2026-12-07 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "carrossel_fotos",
+      "redes": [
+        "tiktok"
+      ],
+      "midia_no_repositorio": [
+        "posts/094g-festivais-inverno-guia/slides/01.jpg"
+      ],
+      "legenda": "Festivais do inverno Stardew Valley: o que fazer em cada um ❄️ Dia 8 Festival de Gelo, 12 e 13 festival das lulas, 15 a 17 Mercado Noturno e 25 Festa da Estrela Invernal. Salva esse guia!\n#stardewvalley #stardewvalleydicas #inverno #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar"
+    },
+    {
+      "id": "p085v",
+      "titulo": "NÃO coloca ESSE PEIXE no lago",
+      "quando_brasilia": "2026-12-08 12:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "video",
+      "redes": [
+        "tiktok",
+        "instagram"
+      ],
+      "midia_no_repositorio": [
+        "posts/085-lago-salmao-hibrido/video-15x.mp4"
+      ],
+      "legenda": "NÃO coloca o Salmão Híbrido no seu Lago de Peixes 🐟 Ele começa com espaço pra 10, mas NÃO se reproduz: você mesma vai ter que pescar os 10. O lago custa 5.000 ouros, 200 pedras, 5 algas marinhas e 5 algas verdes, ocupa 5x5 e fica pronto em 2 dias. Peixe lendário: só cabe 1. Alga não entra (só peixe, coral e ouriço-do-mar).\nQual peixe tá no seu lago?\n#stardewvalley #lagodepeixes #pescastardew #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar",
+      "capa": {
+        "segundo_do_video": 0.0,
+        "imagem": "posts/085-lago-salmao-hibrido/video-capa.jpg"
+      },
+      "drive_pasta": "2026-12-08_0700_nao-coloca-esse-peixe-no-lago",
+      "obs_drive": "cópia do post na pasta do Drive (subpasta drive_pasta). Só cópia: agende TikTok e Instagram normalmente por aqui.",
+      "substituir_metricool_post_id": "455576631",
+      "acao": "EDITAR o post agendado com esse id no Metricool (mesmo horário): trocar mídia, legenda, redes e título por esta versão nova"
+    },
+    {
+      "id": "p095g",
+      "titulo": "Qual minério em cada andar? (Guia de bolso Stardew)",
+      "quando_brasilia": "2026-12-08 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "carrossel_fotos",
+      "redes": [
+        "tiktok"
+      ],
+      "midia_no_repositorio": [
+        "posts/095g-minerio-por-andar-guia/slides/01.jpg"
+      ],
+      "legenda": "Minas Stardew Valley: qual minério em cada andar ⛏️ Cobre desde o 2, ferro a partir do 41, ouro a partir do 81, pedra mística no 101+, fruta-estrela no andar 100 e a chave da Caveira no 120. Salva esse guia!\n#stardewvalley #stardewvalleydicas #minas #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar"
+    }
+  ]
 }
