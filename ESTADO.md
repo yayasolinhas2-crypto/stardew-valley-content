@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Bom dia 06/12: Vitor agendou 091g/085v/086v/092v/093v. p085v refeito SEM "Comenta LAGO" (tirei a última cena, narração reaproveitada) e pedido de troca ao Vitor (substitui_metricool). CRÉDITOS DO GEMINI ACABARAM (402 prepayment depleted) → sem TTS nem vídeo IA até o Vitor recarregar. Guias (guia_grade.py) não dependem do Gemini.
 - Fila 05/12 22h: Vitor voltou e agendou 091g, 085v, 086v, 092v, 093v (painel marcado). 087c/090g ficaram À MÃO (marquei postar_a_mao). p081v saiu no TikTok+IG (já publicado, 409). PENDENTE pra Pauta/Bom dia: o VÍDEO do p085v (ter 08/12 12:00, Metricool 455576631) ainda fala e mostra 'Comenta LAGO' (regra de 04/12). Refazer sem o CTA e pedir troca ao Vitor (substitui_metricool) até seg 07/12.
 - Pauta 05/12: novo tools/guia_grade.py (guia de 1 página a partir de guia.json). Feitos p094g (festivais do inverno) e p095g (minério por andar), AGUARDANDO. Sem gravação nova.
 - Bom dia 05/12 (sáb): Vitor sem agendar desde 03/12 (087c/090g pedidos à mão pra Yasmin; 091g, 085v, 086v, 092v, 093v na fila). Auditoria ok (consertei auditoria.py p/ pastas NNNg/NNNc). p092v tem 36,3 s (novela, aceito). Sem gravação nova.

@@ -38,8 +38,7 @@
     640
    ],
    "selo": "5.000 ouros",
-   "fala": "[explicando] O lago custa cinco mil ouros, duzentas pedras, cinco algas marinhas e cinco algas verdes.",
-   "cta": "comenta LAGO"
+   "fala": "[explicando] O lago custa cinco mil ouros, duzentas pedras, cinco algas marinhas e cinco algas verdes."
   },
   {
    "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
@@ -59,14 +58,6 @@
    "ini": 13.5,
    "selo": "Alga não entra",
    "fala": "[surpresa] E alga não entra: só peixe, coral e ouriço-do-mar."
-  },
-  {
-   "src": "gravacoes/bruto/novas/1122/D4F7.mp4",
-   "ini": 28.5,
-   "inteiro": true,
-   "selo": "Comenta LAGO",
-   "fala": "[divertida] Comenta LAGO e manda pra amiga que encheu o lago de Salmão Híbrido!",
-   "cta": "comenta LAGO"
   }
  ]
 }
