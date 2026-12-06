@@ -1,0 +1,8 @@
+{"titulo":"O que cada<br><em>máquina faz</em>","fita":"o que entra · quanto <b>demora</b> · quanto <b>vale</b>","rodape":"preço base, qualidade normal · wiki","colunas":3,"altura_cartao":405,"fonte_nome":28,"destaque":"MAIS LUCRO",
+"cartoes":[
+ {"icone":"Keg","nome":"Barril","texto":"fruta vira <b>vinho</b><br>~6 dias","num":"3× a fruta","altura":150,"destaque":true},
+ {"icone":"Preserves_Jar","nome":"Jarra","texto":"fruta vira <b>geleia</b><br>2 a 3 dias","num":"2× + 50","altura":150},
+ {"icone":"Cheese_Press","nome":"Prensa","texto":"leite vira <b>queijo</b><br>3 horas","num":"230g","altura":150},
+ {"icone":"Mayonnaise_Machine","nome":"Maionese","texto":"ovo vira <b>maionese</b><br>3 horas","num":"190g","altura":150},
+ {"icone":"Loom","nome":"Tear","texto":"lã vira <b>tecido</b><br>4 horas","num":"470g","altura":150},
+ {"icone":"Bee_House","nome":"Colmeia","texto":"<b>mel</b> a cada<br>4 noites","num":"100 a 680g","altura":150}]}

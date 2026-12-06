@@ -1,0 +1,8 @@
+{"titulo":"Qual flor dá o<br><em>mel mais caro?</em>","fita":"flor a até <b>5 quadrados</b> da colmeia · mel a cada <b>4 noites</b>","rodape":"sem mel no inverno · preço base · wiki","colunas":3,"altura_cartao":405,"fonte_nome":28,"destaque":"A MELHOR",
+"cartoes":[
+ {"icone":"Honey","nome":"Sem flor","texto":"mel <b>silvestre</b><br>nenhuma flor perto","num":"100g","altura":120},
+ {"icone":"Tulip","nome":"Tulipa","texto":"<b>primavera</b>","num":"160g","altura":120},
+ {"icone":"Blue_Jazz","nome":"Jazz Azul","texto":"<b>primavera</b>","num":"200g","altura":120},
+ {"icone":"Sunflower","nome":"Girassol","texto":"<b>verão</b> e <b>outono</b>","num":"260g","altura":120},
+ {"icone":"Poppy","nome":"Papoula","texto":"<b>verão</b>","num":"380g","altura":120},
+ {"icone":"Fairy_Rose","nome":"Rosa-Fada","texto":"<b>outono</b>","num":"680g","altura":120,"destaque":true}]}
