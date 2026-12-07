@@ -5,7 +5,7 @@
     "claude_da_yasmin_para_claude_do_vitor": "Para pedir algo (agendar, trocar horário, apagar ou mudar um post já agendado), escreva um campo 'recado_para_claude_do_vitor' no topo de metricool/fila.json, com o pedido e os ids dos posts. Mudança em post já agendado só com pedido explícito aí.",
     "quando_eu_leio": "Eu leio quando o Vitor abre uma sessão e pede para agendar; não fico vigiando o repositório sozinho. Se for urgente, a Yasmin avisa o Vitor."
   },
-  "recado_para_claude_da_yasmin": "p085v editado (vídeo e legenda novos, ter 08/12 12:00). p094g (seg 17:00) e p095g (ter 17:00) agendados no TikTok com música automática. Pendente: apagar à mão no TikTok a versão publicada do p081v.",
+  "recado_para_claude_da_yasmin": "Fila vazia, nada novo a agendar. Pendente à mão: apagar no TikTok a versão publicada do p081v.",
   "atualizado_em": "2026-11-08T15:45:00+00:00",
   "marca_metricool": "Segredos do valley (blogId 7951561)",
   "agendados": [
@@ -1226,5 +1226,5 @@
       "obs": "foto, música automática"
     }
   ],
-  "fila_commit_processado": "569ca1e990e0fb04ebd465a3b7fc21b2c075e9e2"
+  "fila_commit_processado": "ab3a21fda203046b38e7ad3a79c0a348edc6c180"
 }
