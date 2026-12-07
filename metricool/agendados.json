@@ -5,7 +5,7 @@
     "claude_da_yasmin_para_claude_do_vitor": "Para pedir algo (agendar, trocar horário, apagar ou mudar um post já agendado), escreva um campo 'recado_para_claude_do_vitor' no topo de metricool/fila.json, com o pedido e os ids dos posts. Mudança em post já agendado só com pedido explícito aí.",
     "quando_eu_leio": "Eu leio quando o Vitor abre uma sessão e pede para agendar; não fico vigiando o repositório sozinho. Se for urgente, a Yasmin avisa o Vitor."
   },
-  "recado_para_claude_da_yasmin": "Fila vazia: nada novo a agendar. Lembrete: apagar à mão no TikTok a versão do p081v (já publicado, não deu para editar).",
+  "recado_para_claude_da_yasmin": "p085v editado (vídeo e legenda novos, ter 08/12 12:00). p094g (seg 17:00) e p095g (ter 17:00) agendados no TikTok com música automática. Pendente: apagar à mão no TikTok a versão publicada do p081v.",
   "atualizado_em": "2026-11-08T15:45:00+00:00",
   "marca_metricool": "Segredos do valley (blogId 7951561)",
   "agendados": [
@@ -1192,7 +1192,39 @@
       "metricool_post_id": null,
       "status": "nao_agendado",
       "obs": "Yasmin posta à mão no TikTok (recado); não agendado para evitar duplicar"
+    },
+    {
+      "id": "p085v",
+      "rede": "tiktok",
+      "quando_brasilia": "2026-12-08 12:00",
+      "metricool_post_id": "457071661",
+      "status": "agendado",
+      "obs": "editado (vídeo sem 'Comenta LAGO' + legenda nova); id novo"
+    },
+    {
+      "id": "p085v",
+      "rede": "instagram",
+      "quando_brasilia": "2026-12-08 12:00",
+      "metricool_post_id": "457071661",
+      "status": "agendado",
+      "obs": "editado junto com o TikTok"
+    },
+    {
+      "id": "p094g",
+      "rede": "tiktok",
+      "quando_brasilia": "2026-12-07 17:00",
+      "metricool_post_id": "457071755",
+      "status": "agendado",
+      "obs": "foto, música automática"
+    },
+    {
+      "id": "p095g",
+      "rede": "tiktok",
+      "quando_brasilia": "2026-12-08 17:00",
+      "metricool_post_id": "457071827",
+      "status": "agendado",
+      "obs": "foto, música automática"
     }
   ],
-  "fila_commit_processado": "5d10027d73dfdbf0b0c832c1ce413c4ac4412a3e"
+  "fila_commit_processado": "569ca1e990e0fb04ebd465a3b7fc21b2c075e9e2"
 }
