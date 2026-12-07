@@ -15,7 +15,9 @@ def main(post):
     h = ''
     for c in g['cartoes']:
         h += (f'<div class="tc {"melhor" if c.get("destaque") else ""}"><div class="arv"><img src="../../assets/icons/{c["icone"]}.png" style="height:{c.get("altura", 150)}px"></div>'
-              f'<div class="tn">{c["nome"]}</div><div class="prod" style="height:{c.get("altura_texto", 84)}px"><span style="font-size:{c.get("fonte", 22)}px;text-align:center;width:100%">{c["texto"]}</span></div>'
+              f'<div class="tn">{c["nome"]}</div><div class="prod" style="height:{c.get("altura_texto", 84)}px;justify-content:center">'
+              + (f'<img src="../../assets/icons/{c["item"]}.png" style="width:{c.get("item_tam",64)}px;height:{c.get("item_tam",64)}px;image-rendering:pixelated">' if c.get('item') else '')
+              + f'<span style="font-size:{c.get("fonte", 22)}px;text-align:center;{"" if c.get("item") else "width:100%"}">{c["texto"]}</span></div>'
               f'<div class="nums"><b class="g">{c["num"]}</b></div></div>')
     html = head + f'''</style><style>{extra}</style></head><body>
 <section class="pg cen-campo" id="s1">

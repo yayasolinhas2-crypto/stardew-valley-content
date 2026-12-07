@@ -1,0 +1,130 @@
+{
+ "titulo": "O presente que<br><em>cada um AMA</em>",
+ "fita": "presente amado · <b>aniversário</b>",
+ "rodape": "no aniversário vale 8× · wiki",
+ "colunas": 4,
+ "altura_cartao": 262,
+ "fonte_nome": 28,
+ "cartoes": [
+  {
+   "icone": "Alex_Icon",
+   "nome": "Alex",
+   "texto": "",
+   "item": "Complete_Breakfast",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "verão 13",
+   "altura": 84
+  },
+  {
+   "icone": "Elliott_Icon",
+   "nome": "Elliott",
+   "texto": "",
+   "item": "Duck_Feather",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "outono 5",
+   "altura": 84
+  },
+  {
+   "icone": "Harvey_Icon",
+   "nome": "Harvey",
+   "texto": "",
+   "item": "Coffee",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "inverno 14",
+   "altura": 84
+  },
+  {
+   "icone": "Sam_Icon",
+   "nome": "Sam",
+   "texto": "",
+   "item": "Cactus_Fruit",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "verão 17",
+   "altura": 84
+  },
+  {
+   "icone": "Sebastian_Icon",
+   "nome": "Sebastian",
+   "texto": "",
+   "item": "Frozen_Tear",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "inverno 10",
+   "altura": 84
+  },
+  {
+   "icone": "Shane_Icon",
+   "nome": "Shane",
+   "texto": "",
+   "item": "Beer",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "primavera 20",
+   "altura": 84
+  },
+  {
+   "icone": "Abigail_Icon",
+   "nome": "Abigail",
+   "texto": "",
+   "item": "Amethyst",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "outono 13",
+   "altura": 84
+  },
+  {
+   "icone": "Emily_Icon",
+   "nome": "Emily",
+   "texto": "",
+   "item": "Cloth",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "primavera 27",
+   "altura": 84
+  },
+  {
+   "icone": "Haley_Icon",
+   "nome": "Haley",
+   "texto": "",
+   "item": "Sunflower",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "primavera 14",
+   "altura": 84
+  },
+  {
+   "icone": "Leah_Icon",
+   "nome": "Leah",
+   "texto": "",
+   "item": "Goat_Cheese",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "inverno 23",
+   "altura": 84
+  },
+  {
+   "icone": "Maru_Icon",
+   "nome": "Maru",
+   "texto": "",
+   "item": "Strawberry",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "verão 10",
+   "altura": 84
+  },
+  {
+   "icone": "Penny_Icon",
+   "nome": "Penny",
+   "texto": "",
+   "item": "Poppy",
+   "item_tam": 54,
+   "altura_texto": 64,
+   "num": "outono 2",
+   "altura": 84
+  }
+ ]
+}

@@ -223,6 +223,7 @@
 | Guia de bolso: minério por andar (foto TikTok) | p095g (aguardando, 08/12 17:00) | — |
 | Guia de bolso: o que cada máquina faz (foto TikTok) | p096g (aguardando, 09/12 17:00) | — |
 | Guia de bolso: qual flor dá o mel mais caro (foto TikTok) | p097g (aguardando, 10/12 17:00) | — |
+| Guia de bolso: presente que cada solteiro ama + aniversário (foto TikTok) | p098g (aguardando, 11/12 17:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 
