@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Pauta 08/12: sem gravação nova. Feito p099g (planta 1 vez, colhe a estação toda; 12 plantações com dias da wiki) pra sáb 12/12 17:00, AGUARDANDO. Só 1 guia: 096g/097g/098g ainda sem aprovação.
 - Bom dia 08/12: tudo agendado até qui 10/12; aguardando 096g/097g/098g. Sem gravação nova.
 - Pauta 07/12: feito p098g (presente que cada solteiro ama, ícones dos itens), AGUARDANDO. guia_grade.py agora aceita ícone de item no cartão ('item'). Só 1 guia hoje porque 096g/097g ainda esperam aprovação.
 - Bom dia 07/12 (seg): tudo agendado até qui 10/12 (085v trocado sem "comenta"; 094g/095g agendados). Aguardando: 096g, 097g. Skills GitHub: nada útil. Sem gravação nova. Créditos Gemini: ver com Vitor.

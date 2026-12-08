@@ -1,0 +1,119 @@
+{
+ "titulo": "Planta 1 vez,<br><em>colhe a estação TODA</em>",
+ "fita": "1ª colheita · depois volta <b>sozinha</b>",
+ "rodape": "dias base, sem fertilizante · wiki",
+ "colunas": 4,
+ "altura_cartao": 262,
+ "fonte_nome": 28,
+ "destaque": "TODO DIA",
+ "cartoes": [
+  {
+   "icone": "Strawberry",
+   "nome": "Morango",
+   "texto": "<b>primavera</b><br>1ª em 8 dias",
+   "num": "a cada 4 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Green_Bean",
+   "nome": "Vagem",
+   "texto": "<b>primavera</b><br>1ª em 10 dias",
+   "num": "a cada 3 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Coffee_Bean",
+   "nome": "Café",
+   "texto": "<b>prim. e verão</b><br>1ª em 10 dias",
+   "num": "a cada 2 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Blueberry",
+   "nome": "Mirtilo",
+   "texto": "<b>verão</b><br>1ª em 13 dias",
+   "num": "a cada 4 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Hops",
+   "nome": "Lúpulo",
+   "texto": "<b>verão</b><br>1ª em 11 dias",
+   "num": "TODO DIA",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": true
+  },
+  {
+   "icone": "Hot_Pepper",
+   "nome": "Pimenta",
+   "texto": "<b>verão</b><br>1ª em 5 dias",
+   "num": "a cada 3 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Tomato",
+   "nome": "Tomate",
+   "texto": "<b>verão</b><br>1ª em 11 dias",
+   "num": "a cada 4 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Corn",
+   "nome": "Milho",
+   "texto": "<b>verão e outono</b><br>1ª em 14 dias",
+   "num": "a cada 4 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Cranberries",
+   "nome": "Oxicoco",
+   "texto": "<b>outono</b><br>1ª em 7 dias",
+   "num": "a cada 5 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Grape",
+   "nome": "Uva",
+   "texto": "<b>outono</b><br>1ª em 10 dias",
+   "num": "a cada 3 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Eggplant",
+   "nome": "Berinjela",
+   "texto": "<b>outono</b><br>1ª em 5 dias",
+   "num": "a cada 5 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  },
+  {
+   "icone": "Pineapple",
+   "nome": "Abacaxi",
+   "texto": "<b>verão</b><br>1ª em 14 dias",
+   "num": "a cada 7 dias",
+   "altura": 84,
+   "altura_texto": 64,
+   "destaque": false
+  }
+ ]
+}
