@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Pauta 09/12: NÃO produzi. 096g–099g (4 guias) ainda sem aprovação e sem gravação nova; evitar acumular (como em 27–29/11).
 - Bom dia 09/12: hoje p086v (IG 12:00) e p092v novelinha (19:30). p096g (HOJE 17:00) ainda sem aprovação → se aprovar tarde, postar à mão. 097g–099g aguardando. Fila do Vitor vazia, sem gravação nova. Sexta 11/12: pedir prints e comparar novelinhas.
 - Pauta 08/12: sem gravação nova. Feito p099g (planta 1 vez, colhe a estação toda; 12 plantações com dias da wiki) pra sáb 12/12 17:00, AGUARDANDO. Só 1 guia: 096g/097g/098g ainda sem aprovação.
 - Bom dia 08/12: tudo agendado até qui 10/12; aguardando 096g/097g/098g. Sem gravação nova.
