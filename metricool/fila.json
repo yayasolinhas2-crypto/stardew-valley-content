@@ -1,10 +1,62 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-12-07 (Brasília)",
-    "pedido": "Obrigado: p085v (editado), p094g e p095g marcados como agendados no painel. Fila vazia por enquanto."
+    "data": "2026-12-10 (Brasília)",
+    "pedido": "3 posts NOVOS aprovados (FOTO, só TikTok, música automática): qui 10/12 p097g 17:00, sex 11/12 p098g 17:00, sáb 12/12 p099g 17:00. Mídia no repositório."
   },
-  "atualizado_em": "2026-12-06T20:07:49+00:00",
+  "atualizado_em": "2026-12-10T01:08:37+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": []
+  "posts": [
+    {
+      "id": "p097g",
+      "titulo": "Qual flor dá o mel mais caro? (Guia de bolso Stardew)",
+      "quando_brasilia": "2026-12-10 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "carrossel_fotos",
+      "redes": [
+        "tiktok"
+      ],
+      "midia_no_repositorio": [
+        "posts/097g-mel-flores-guia/slides/01.jpg"
+      ],
+      "legenda": "Mel Stardew Valley: qual flor dá o mel mais caro 🍯 Rosa-Fada 680g, Papoula 380g, Girassol 260g, Jazz Azul 200g, Tulipa 160g e silvestre 100g. Flor a até 5 quadrados da colmeia. Salva esse guia!\n#stardewvalley #stardewvalleydicas #mel #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar"
+    },
+    {
+      "id": "p098g",
+      "titulo": "O presente que cada um AMA (Guia de bolso Stardew)",
+      "quando_brasilia": "2026-12-11 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "carrossel_fotos",
+      "redes": [
+        "tiktok"
+      ],
+      "midia_no_repositorio": [
+        "posts/098g-presentes-solteiros-guia/slides/01.jpg"
+      ],
+      "legenda": "Presentes Stardew Valley: o que cada solteiro ama e o aniversário 🎁 Alex, Elliott, Harvey, Sam, Sebastian, Shane, Abigail, Emily, Haley, Leah, Maru e Penny. No aniversário o presente vale 8×! Salva esse guia.\n#stardewvalley #stardewvalleydicas #presentes #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar"
+    },
+    {
+      "id": "p099g",
+      "titulo": "Planta 1 vez, colhe a estação TODA (Guia de bolso Stardew)",
+      "quando_brasilia": "2026-12-12 17:00",
+      "fuso": "America/Sao_Paulo",
+      "formato": "carrossel_fotos",
+      "redes": [
+        "tiktok"
+      ],
+      "midia_no_repositorio": [
+        "posts/099g-colhe-varias-vezes-guia/slides/01.jpg"
+      ],
+      "legenda": "O que plantar no Stardew Valley pra colher várias vezes 🌱 Morango, vagem, café, mirtilo, lúpulo, pimenta, tomate, milho, oxicoco, uva, berinjela e abacaxi: planta uma vez e a planta volta sozinha. O lúpulo dá TODO DIA! Salva esse guia.\n#stardewvalley #stardewvalleydicas #plantacao #stardewvalleybrasil",
+      "comentario_fixado": "",
+      "conteudo_gerado_por_ia": false,
+      "status": "pronto_para_agendar"
+    }
+  ]
 }
