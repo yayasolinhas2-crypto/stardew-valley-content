@@ -2,28 +2,11 @@
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
     "data": "2026-12-10 (Brasília)",
-    "pedido": "4 posts NOVOS aprovados (FOTO, só TikTok, música automática): qui 10/12 p097g 17:00, sex 11/12 p098g 17:00, sáb 12/12 p099g 17:00, dom 13/12 p096g 17:00 (remarcado: perdeu o horário de 09/12). Mídia no repositório."
+    "pedido": "Sem agendamento desde 07/12. Agendar (FOTO, só TikTok, música automática): sex 11/12 p098g 17:00, sáb 12/12 p099g 17:00, dom 13/12 p096g 17:00. p097g (qui 10/12) já passou: NÃO agendar (fica com a Yasmin, à mão)."
   },
   "atualizado_em": "2026-12-10T14:48:14+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
   "posts": [
-    {
-      "id": "p097g",
-      "titulo": "Qual flor dá o mel mais caro? (Guia de bolso Stardew)",
-      "quando_brasilia": "2026-12-10 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "carrossel_fotos",
-      "redes": [
-        "tiktok"
-      ],
-      "midia_no_repositorio": [
-        "posts/097g-mel-flores-guia/slides/01.jpg"
-      ],
-      "legenda": "Mel Stardew Valley: qual flor dá o mel mais caro 🍯 Rosa-Fada 680g, Papoula 380g, Girassol 260g, Jazz Azul 200g, Tulipa 160g e silvestre 100g. Flor a até 5 quadrados da colmeia. Salva esse guia!\n#stardewvalley #stardewvalleydicas #mel #stardewvalleybrasil",
-      "comentario_fixado": "",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar"
-    },
     {
       "id": "p098g",
       "titulo": "O presente que cada um AMA (Guia de bolso Stardew)",
