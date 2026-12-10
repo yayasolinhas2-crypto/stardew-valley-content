@@ -1,0 +1,77 @@
+{
+ "titulo": "Quanto custa<br><em>cada animal</em>",
+ "fita": "preço na <b>Marnie</b> · o que ele dá",
+ "rodape": "preço base do produto, qualidade normal · wiki",
+ "colunas": 3,
+ "altura_cartao": 420,
+ "fonte_nome": 30,
+ "destaque": "MAIS VALE",
+ "cartoes": [
+  {
+   "icone": "White_Chicken",
+   "nome": "Galinha",
+   "item": "Egg",
+   "item_tam": 54,
+   "texto": "ovo <b>50g</b><br>galinheiro",
+   "num": "800g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": false
+  },
+  {
+   "icone": "Duck",
+   "nome": "Pato",
+   "item": "Duck_Egg",
+   "item_tam": 54,
+   "texto": "ovo <b>95g</b><br>galinheiro grande",
+   "num": "1.200g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": false
+  },
+  {
+   "icone": "White_Cow",
+   "nome": "Vaca",
+   "item": "Milk",
+   "item_tam": 54,
+   "texto": "leite <b>125g</b><br>celeiro",
+   "num": "1.500g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": false
+  },
+  {
+   "icone": "Goat",
+   "nome": "Cabra",
+   "item": "Goat_Milk",
+   "item_tam": 54,
+   "texto": "leite <b>225g</b><br>celeiro grande",
+   "num": "4.000g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": false
+  },
+  {
+   "icone": "Sheep",
+   "nome": "Ovelha",
+   "item": "Wool",
+   "item_tam": 54,
+   "texto": "lã <b>340g</b><br>celeiro de luxo",
+   "num": "8.000g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": false
+  },
+  {
+   "icone": "Pig",
+   "nome": "Porco",
+   "item": "Truffle",
+   "item_tam": 54,
+   "texto": "trufa <b>625g</b><br>celeiro de luxo",
+   "num": "16.000g",
+   "altura": 120,
+   "altura_texto": 110,
+   "destaque": true
+  }
+ ]
+}

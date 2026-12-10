@@ -1,0 +1,87 @@
+{
+ "titulo": "Quanto custa<br><em>melhorar ferramenta</em>",
+ "fita": "no <b>Clint</b> · fica pronta em <b>2 dias</b>",
+ "rodape": "picareta, machado, enxada e regador · wiki",
+ "colunas": 4,
+ "altura_cartao": 300,
+ "fonte_nome": 28,
+ "destaque": "18 DE UMA VEZ",
+ "cartoes": [
+  {
+   "icone": "Copper_Pickaxe",
+   "nome": "Cobre",
+   "item": "Copper_Bar",
+   "item_tam": 48,
+   "texto": "+ 5 barras",
+   "num": "2.000g",
+   "altura": 90,
+   "altura_texto": 70
+  },
+  {
+   "icone": "Steel_Pickaxe",
+   "nome": "Aço",
+   "item": "Iron_Bar",
+   "item_tam": 48,
+   "texto": "+ 5 barras",
+   "num": "5.000g",
+   "altura": 90,
+   "altura_texto": 70
+  },
+  {
+   "icone": "Gold_Pickaxe",
+   "nome": "Ouro",
+   "item": "Gold_Bar",
+   "item_tam": 48,
+   "texto": "+ 5 barras",
+   "num": "10.000g",
+   "altura": 90,
+   "altura_texto": 70
+  },
+  {
+   "icone": "Iridium_Pickaxe",
+   "nome": "Irídio",
+   "item": "Iridium_Bar",
+   "item_tam": 48,
+   "texto": "+ 5 barras",
+   "num": "25.000g",
+   "altura": 90,
+   "altura_texto": 70
+  },
+  {
+   "icone": "Copper_Watering_Can",
+   "nome": "Regador",
+   "texto": "molha",
+   "num": "3 quadrados",
+   "altura": 90,
+   "altura_texto": 70,
+   "destaque": false
+  },
+  {
+   "icone": "Steel_Watering_Can",
+   "nome": "Regador",
+   "texto": "molha",
+   "num": "5 quadrados",
+   "altura": 90,
+   "altura_texto": 70,
+   "destaque": false
+  },
+  {
+   "icone": "Gold_Watering_Can",
+   "nome": "Regador",
+   "texto": "molha",
+   "num": "9 (3×3)",
+   "altura": 90,
+   "altura_texto": 70,
+   "destaque": false
+  },
+  {
+   "icone": "Iridium_Watering_Can",
+   "nome": "Regador",
+   "texto": "molha",
+   "num": "18 (6×3)",
+   "altura": 90,
+   "altura_texto": 70,
+   "destaque": true
+  }
+ ]
+}
