@@ -1,0 +1,56 @@
+{
+ "titulo": "Como casar no<br><em>Stardew Valley</em>",
+ "fita": "o passo a passo <b>completo</b>",
+ "rodape": "valores e regras da wiki",
+ "colunas": 3,
+ "altura_cartao": 400,
+ "fonte_nome": 30,
+ "destaque": "O MAIS CARO",
+ "cartoes": [
+  {
+   "icone": "HeartIconLarge",
+   "nome": "1. Amizade",
+   "texto": "chegue a <b>8 corações</b><br>(aí trava)",
+   "num": "8 ❤",
+   "altura": 80
+  },
+  {
+   "icone": "Bouquet",
+   "nome": "2. Buquê",
+   "texto": "compra no <b>Pierre</b><br>e dá pra pessoa",
+   "num": "200g",
+   "altura": 110
+  },
+  {
+   "icone": "Robin_Icon",
+   "nome": "3. Casa",
+   "texto": "1ª reforma: <b>Robin</b><br>+ 450 madeiras",
+   "num": "10.000g",
+   "altura": 90,
+   "item": "Wood",
+   "item_tam": 40
+  },
+  {
+   "icone": "HeartIconLarge",
+   "nome": "4. Namoro",
+   "texto": "suba até<br><b>10 corações</b>",
+   "num": "10 ❤",
+   "altura": 80
+  },
+  {
+   "icone": "Mermaid's_Pendant",
+   "nome": "5. Pingente",
+   "texto": "Velho Marinheiro<br>praia, <b>dia de chuva</b>",
+   "num": "5.000g",
+   "altura": 110,
+   "destaque": true
+  },
+  {
+   "icone": "Wedding_Ring",
+   "nome": "6. Casamento",
+   "texto": "a pessoa aceita<br>e o casório é em",
+   "num": "3 dias",
+   "altura": 110
+  }
+ ]
+}

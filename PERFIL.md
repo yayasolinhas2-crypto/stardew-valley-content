@@ -227,6 +227,7 @@
 | Guia de bolso: plantações que colhem várias vezes (foto TikTok) | p099g (aprovado, 12/12 17:00) | — |
 | Guia de bolso: quanto custa cada animal da Marnie + produto (foto TikTok) | p100g (aguardando, 14/12 17:00) | — |
 | Guia de bolso: quanto custa melhorar ferramenta no Clint + área do regador (foto TikTok) | p101g (aguardando, 15/12 17:00) | — |
+| Guia de bolso: como casar, passo a passo (foto TikTok) | p102g (aguardando, 16/12 17:00) | — |
 | Espada da Galáxia (história) / Vagem parte 2 / Ovas de peixe (guia) | p058v / p060v / p059c | — |
 | Coisas que eu queria saber (parte 2): Semente Antiga, Ovo de Dinossauro, Fragmento Prismático → Espada Galáctica, Irrigador de Qualidade | p043c (fotos TikTok, aguardando, 20/11) | — |
 
