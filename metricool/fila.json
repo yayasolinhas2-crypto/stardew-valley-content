@@ -1,29 +1,12 @@
 {
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
-    "data": "2026-12-10 (Brasília)",
-    "pedido": "Sem agendamento desde 07/12. Agendar (FOTO, só TikTok, música automática): sex 11/12 p098g 17:00, sáb 12/12 p099g 17:00, dom 13/12 p096g 17:00. p097g (qui 10/12) já passou: NÃO agendar (fica com a Yasmin, à mão)."
+    "data": "2026-12-11 (Brasília)",
+    "pedido": "Sem agendamento desde 07/12. Agendar (FOTO, só TikTok, música automática): sáb 12/12 p099g 17:00 e dom 13/12 p096g 17:00. p097g e p098g já passaram: NÃO agendar (ficam com a Yasmin, à mão)."
   },
   "atualizado_em": "2026-12-10T14:48:14+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
   "posts": [
-    {
-      "id": "p098g",
-      "titulo": "O presente que cada um AMA (Guia de bolso Stardew)",
-      "quando_brasilia": "2026-12-11 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "carrossel_fotos",
-      "redes": [
-        "tiktok"
-      ],
-      "midia_no_repositorio": [
-        "posts/098g-presentes-solteiros-guia/slides/01.jpg"
-      ],
-      "legenda": "Presentes Stardew Valley: o que cada solteiro ama e o aniversário 🎁 Alex, Elliott, Harvey, Sam, Sebastian, Shane, Abigail, Emily, Haley, Leah, Maru e Penny. No aniversário o presente vale 8×! Salva esse guia.\n#stardewvalley #stardewvalleydicas #presentes #stardewvalleybrasil",
-      "comentario_fixado": "",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar"
-    },
     {
       "id": "p099g",
       "titulo": "Planta 1 vez, colhe a estação TODA (Guia de bolso Stardew)",
