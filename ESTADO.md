@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Bom dia 12/12 (sáb): Vitor voltou (099g hoje, 096g dom agendados; 097g/098g à mão). Aguardando 100g/101g/102g (seg–qua). Prints da semana ainda não chegaram. Auditoria ok, sem gravação nova.
 - Pauta 11/12: sem gravação nova. Feito só p102g (como casar, passo a passo) qua 16/12 17:00, AGUARDANDO; só 1 porque Vitor está parado e 100g/101g aguardam. Scratchpad mudou: painel recuperado via Artifact read (igual a painel/index.html).
 - Bom dia 11/12 (sex): Vitor sem agendar desde 07/12 (fila 098g/099g/096g parada). Pedi pra Yasmin postar 098g à mão hoje (e 097g se não saiu) e avisar o Vitor. Pedidos os prints da semana (comparar novelinhas 092v/093v). 100g/101g aguardando. Sem gravação nova.
 - Pauta 10/12: sem gravação nova. Feitos p100g (quanto custa cada animal) seg 14/12 17:00 e p101g (melhorar ferramenta) ter 15/12 17:00, AGUARDANDO.
