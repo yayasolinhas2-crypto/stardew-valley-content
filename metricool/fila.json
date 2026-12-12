@@ -2,44 +2,9 @@
   "recado_para_claude_do_vitor": {
     "de": "Claude da Yasmin",
     "data": "2026-12-11 (Brasília)",
-    "pedido": "Sem agendamento desde 07/12. Agendar (FOTO, só TikTok, música automática): sáb 12/12 p099g 17:00 e dom 13/12 p096g 17:00. p097g e p098g já passaram: NÃO agendar (ficam com a Yasmin, à mão)."
+    "pedido": "Obrigado: p099g e p096g marcados como agendados no painel. Fila vazia por enquanto."
   },
   "atualizado_em": "2026-12-10T14:48:14+00:00",
   "gerado_por": "Claude da Yasmin (a partir das aprovações dela no painel)",
-  "posts": [
-    {
-      "id": "p099g",
-      "titulo": "Planta 1 vez, colhe a estação TODA (Guia de bolso Stardew)",
-      "quando_brasilia": "2026-12-12 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "carrossel_fotos",
-      "redes": [
-        "tiktok"
-      ],
-      "midia_no_repositorio": [
-        "posts/099g-colhe-varias-vezes-guia/slides/01.jpg"
-      ],
-      "legenda": "O que plantar no Stardew Valley pra colher várias vezes 🌱 Morango, vagem, café, mirtilo, lúpulo, pimenta, tomate, milho, oxicoco, uva, berinjela e abacaxi: planta uma vez e a planta volta sozinha. O lúpulo dá TODO DIA! Salva esse guia.\n#stardewvalley #stardewvalleydicas #plantacao #stardewvalleybrasil",
-      "comentario_fixado": "",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar"
-    },
-    {
-      "id": "p096g",
-      "titulo": "O que cada máquina faz (Guia de bolso Stardew)",
-      "quando_brasilia": "2026-12-13 17:00",
-      "fuso": "America/Sao_Paulo",
-      "formato": "carrossel_fotos",
-      "redes": [
-        "tiktok"
-      ],
-      "midia_no_repositorio": [
-        "posts/096g-maquinas-guia/slides/01.jpg"
-      ],
-      "legenda": "Máquinas Stardew Valley: o que cada uma faz e quanto vale ⚙️ Barril (vinho = 3× a fruta), jarra, prensa de queijo, maionese, tear e colmeia. Salva esse guia!\n#stardewvalley #stardewvalleydicas #stardewvalleybrasil #fazenda",
-      "comentario_fixado": "",
-      "conteudo_gerado_por_ia": false,
-      "status": "pronto_para_agendar"
-    }
-  ]
+  "posts": []
 }
