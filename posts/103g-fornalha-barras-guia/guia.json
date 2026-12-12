@@ -1,0 +1,77 @@
+{
+ "titulo": "Minério<br><em>vira barra</em>",
+ "fita": "na <b>fornalha</b> · 1 carvão por vez",
+ "rodape": "tempo do jogo · preço de venda base · wiki",
+ "colunas": 3,
+ "altura_cartao": 410,
+ "fonte_nome": 28,
+ "destaque": "MAIS CARA",
+ "cartoes": [
+  {
+   "icone": "Copper_Bar",
+   "nome": "Cobre",
+   "item": "Copper_Ore",
+   "item_tam": 44,
+   "texto": "5 minérios<br>pronta em <b>30min</b>",
+   "num": "vale 60g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": false
+  },
+  {
+   "icone": "Iron_Bar",
+   "nome": "Ferro",
+   "item": "Iron_Ore",
+   "item_tam": 44,
+   "texto": "5 minérios<br>pronta em <b>2 h</b>",
+   "num": "vale 120g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": false
+  },
+  {
+   "icone": "Gold_Bar",
+   "nome": "Ouro",
+   "item": "Gold_Ore",
+   "item_tam": 44,
+   "texto": "5 minérios<br>pronta em <b>5 h</b>",
+   "num": "vale 250g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": false
+  },
+  {
+   "icone": "Iridium_Bar",
+   "nome": "Irídio",
+   "item": "Iridium_Ore",
+   "item_tam": 44,
+   "texto": "5 minérios<br>pronta em <b>8 h</b>",
+   "num": "vale 1.000g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": false
+  },
+  {
+   "icone": "Radioactive_Bar",
+   "nome": "Radioativa",
+   "item": "Radioactive_Ore",
+   "item_tam": 44,
+   "texto": "5 minérios<br>pronta em <b>9h20</b>",
+   "num": "vale 3.000g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": true
+  },
+  {
+   "icone": "Refined_Quartz",
+   "nome": "Quartzo",
+   "item": "Quartz",
+   "item_tam": 44,
+   "texto": "1 quartzo<br>pronta em <b>1h30</b>",
+   "num": "vale 50g",
+   "altura": 96,
+   "altura_texto": 84,
+   "destaque": false
+  }
+ ]
+}
