@@ -225,7 +225,7 @@
 | Guia de bolso: qual flor dá o mel mais caro (foto TikTok) | p097g (aguardando, 10/12 17:00) | — |
 | Guia de bolso: presente que cada solteiro ama + aniversário (foto TikTok) | p098g (aguardando, 11/12 17:00) | — |
 | Guia de bolso: plantações que colhem várias vezes (foto TikTok) | p099g (aprovado, 12/12 17:00) | — |
-| Guia de bolso: quanto custa cada animal da Marnie + produto (foto TikTok) | p100g (aguardando, 14/12 17:00) | — |
+| Guia de bolso: quanto custa cada animal da Marnie + produto (foto TikTok) | p100g (aguardando, 18/12 17:00) | — |
 | Guia de bolso: quanto custa melhorar ferramenta no Clint + área do regador (foto TikTok) | p101g (aguardando, 15/12 17:00) | — |
 | Guia de bolso: como casar, passo a passo (foto TikTok) | p102g (aguardando, 16/12 17:00) | — |
 | Guia de bolso: fornalha, minério vira barra (tempo e preço) (foto TikTok) | p103g (aguardando, 17/12 17:00) | — |
