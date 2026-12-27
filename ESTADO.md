@@ -25,6 +25,7 @@ Erro de 10/11: as rotinas abriam chat novo SEM o repositório e não faziam nada
 - "Stardew · pauta da gringa + anti-repetição (diária)" trig_013AkYWhJMKpEFVbBTQSrhdz, 10:23 PST, no chat do bom dia: confere repetidos, pesquisa o que bomba lá fora (com prova), produz 2 vídeos/dia. Pedido da Yasmin 11/11, foco na meta de 10 mil.
 
 ## Em andamento
+- Bom dia 27/12 (dom): 14º dia sem post. 100g remarcado pra qua 30/12. Pendentes: 101g (hoje), 102g (seg), 103g (ter), 100g (qua). Yasmin sem responder desde 10/12. Sem gravação nova.
 - Pauta 26/12: NÃO produzi. 100g–103g sem aprovação, sem gravação nova.
 - Bom dia 26/12 (sáb): 13º dia sem post. 103g remarcado pra ter 29/12. Pendentes: 100g (hoje), 101g (dom), 102g (seg), 103g (ter). Yasmin sem responder desde 10/12. Sem gravação nova.
 - Pauta 25/12: NÃO produzi. 100g–103g sem aprovação, sem gravação nova.
